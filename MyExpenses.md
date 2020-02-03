@@ -28,8 +28,6 @@ El repositorio cuenta con pruebas tipo Monkey que son una técnica en la que el 
 * Agregar una nueva transferencia
 * Editar una transacción existente
 * Visualizar un histórico de las finanzas personales del usuario
-* Visualizar una distribución de las finanzas personales del usuario
 * Ordenar las finanzas personales del usuario según un criterio
 * Filtrar las finanzas personales del usuario según un criterio
 * Exportar las finanzas personales del usuario
-* Imprimir las finanzas personales del usuario
