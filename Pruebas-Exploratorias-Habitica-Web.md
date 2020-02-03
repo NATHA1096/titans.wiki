@@ -56,6 +56,23 @@ El usuario puede crear un equipo con el que podrá establecer misiones y colabor
 * Visualizar miembros del equipo
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/miembros_equipo.PNG)
 
+* Invitar a una misión
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/inivitar_mision.PNG)
+
+* Enviar mensaje a un miembro del equipo
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/mensaje_miembros_equipo.PNG)
+
+* Crear un grupo
+
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/grupo.PNG)
+
+Esta es una funcionalidad paga de la aplicación en donde se pueden crear grupos, para el manejo de tareas, de roles y obtener más beneficios.
+
+* Opción de ayuda
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/ayuda.PNG)
+
+Se cuenta con una página con preguntas frecuentes y ayuda sobre el funcionamiento de la aplicación.
+
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_equipamiento.png)
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_establo.png)
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_objetos.png)
