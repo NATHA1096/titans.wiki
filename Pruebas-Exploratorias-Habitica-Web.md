@@ -74,17 +74,39 @@ Esta es una funcionalidad paga de la aplicación en donde se pueden crear grupos
 
 Se cuenta con una página con preguntas frecuentes y ayuda sobre el funcionamiento de la aplicación.
 
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_equipamiento.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_establo.png)
+* Inventario
+Esta es una funcionalidad que muestras objetos, equipamiento y un establo directamente relacionado con los habitos que se van siguiendo. A continuación algunas imágenes que explican el comportamiento de cada modulo.
+*Objetos
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_objetos.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios_publicos.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios_chat_taberna.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios_descubre.png)
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/inventario_equipamiento2.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tienda_temporada.png)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tienda_viajeros_del_tiempo.png)
+*Equipamiento
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_equipamiento.png)
+*Establo
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_establo.png)
+
+*Gremios
+Los Gremios son sociedades que permiten a los jugadores de Habitica compartir puntos de vista acerca de intereses similares y competir en desafios grupales. Existen gremios para escritores, músicos, y estudiantes estresados de preparatoria y universidad. Existen gremios publicos, y un chat de taberna.
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios.png)
+*Gremios publicos
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios_publicos.png)
+*Chat de la taberna
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios_chat_taberna.png)
+
+*Desafios
+Corresponden a eventos donde los jugadores compiten para obtener premios por finalizar una serie de tareas. Los desafíos a los cuales te has unido se encuentran bajo "Mis Desafíos" en el menú Desafíos, y todos los demás desafíos (públicos y de gremios) se encuentran bajo "Descubrir Desafíos".
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios.png)
+*Desafios descubre
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios_descubre.png)
+
+*Tienda de articulos
+La tienda se desbloquea cuando el jugador hace clic en su primer Hábito positivo o completa su primera Diaria o Pendiente.
+
+Los artículos disponibles se pueden comprar con monedas de oro, e incluyen equipamiento y artículos especiales de eventos. Los colaboradores también encontrarán equipamiento adicional disponible para ellos. Las tiendas se dividen en tiendas de mercado, misiones, tienda de temporada y viajeros del tiempo.
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tiendas_mercado.png)
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tiendas_mercado2.png)
+*Tienda de temporada
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tienda_temporada.png)
+*Viajeros del tiempo
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tienda_viajeros_del_tiempo.png)
+*Tienda de misiones
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tiendas_misiones.png)
