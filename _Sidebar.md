@@ -1,6 +1,7 @@
 ## Contenido
 <ol>
     <li><a href="">Home</a></li>
+    <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Bit%C3%A1cora">Bitácora</a></li>
     <li><a href="https://github.com/NATHA1096/titans/wiki/Descripci%C3%B3n-de-aplicaciones">Descripción de Aplicaciones</a>
         <ul>
             <li><a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web">Habitica Web</a></li>
@@ -8,8 +9,7 @@
         </ul>
     </li>
     <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1">Sprint 1</a>
-        <ol>
-                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Bit%C3%A1cora">Bitácora</a></li>
+        <ol>                
                 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Pruebas-exploratorias">Pruebas exploratorias</a>
                   <ul>
                     <li><a href="https://github.com/NATHA1096/titans/wiki/Pruebas-Exploratorias-Habitica-Web">Habitica Web</a></li>
