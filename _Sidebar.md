@@ -1,7 +1,7 @@
 ## Contenido
 <ol>
     <li><a href="">Home</a></li>
-    <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Bit%C3%A1cora">Bitácora</a></li>
+    <li><a href="https://github.com/NATHA1096/titans/wiki/Bit%C3%A1cora">Bitácora</a></li>
     <li><a href="https://github.com/NATHA1096/titans/wiki/Descripci%C3%B3n-de-aplicaciones">Descripción de Aplicaciones</a>
         <ul>
             <li><a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web">Habitica Web</a></li>
