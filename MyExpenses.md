@@ -1,9 +1,12 @@
 Es una aplicación que permite el seguimiento de gastos e ingresos, directamente desde un teléfono móvil o tablet.
 
 **Tamaño:** 10M
+<br>
 **Version actual:** 3.0.7.1
+<br>
 **Requiere Android:** 4.1 y versiones posteriores
 
+## **Características:**
 - Hasta cinco cuentas con transferencias (también entre diferentes tipos de moneda)
 - Número ilimitado de plantillas y hasta tres planes para transacciones recurrentes
 - Las transacciones pueden ser agrupadas (por día, semana, mes y año) y filtradas
