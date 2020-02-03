@@ -23,3 +23,7 @@ Para la instalación de esta aplicación web utilizamos docker y seguimos los pa
 * Enviar mensajes a miembros del equipo.
 * Crear un grupo. (Opción paga) Se pueden crear grupos para el manejo de tareas, de roles y obtener más beneficios.
 * Obtener ayuda. (Sección de ayuda con preguntas frecuentes).
+* Inventarios de los objetos obtenidos por medio de desafíos.
+* Tiendas, las cuales se desbloquean cuando el jugador hace clic en su primer hábito positivo o completa su primera Diaria o Pendiente.
+* Gremios, los cuales son grupos sociales que permiten a los jugadores de Habitica discutir acerca de intereses similares y participar en desafíos grupales.
+* Los desafíos son retos de los cuales se puede hacer parte de manera individual o grupal por medio de los gremios.
