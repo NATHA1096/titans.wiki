@@ -15,3 +15,6 @@ Es una aplicación que permite el seguimiento de gastos e ingresos, directamente
 - Se puede personalizar el tema (oscuro y claro) y el tipo de letra
 - Reconciliación: Puede comparar fácilmente los estados de transacción con los recibos de banco
 - Widgets y accesos directos en su pantalla de inicio para introducir información rápidamente
+
+El repositorio cuenta con pruebas tipo Monkey que son una técnica en la que el usuario prueba la aplicación o el sistema proporcionando entradas aleatorias y verificando el comportamiento, o viendo si la aplicación o el sistema fallarán. Las pruebas Monkey generalmente se implementan como pruebas unitarias automáticas y aleatorias.
+<img src="images/monkey-tests.JPG">
