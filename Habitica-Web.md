@@ -6,7 +6,7 @@ https://github.com/HabitRPG/habitica
 
 Para la instalación de esta aplicación web utilizamos docker y seguimos los pasos de instalación que se encuentran en el repositorio. Además pudimos observar que esta desarrollada con node JS y express en la parte del servidor. Y el cliente esta desarrollado en Vue.js. En ambos lados se realizan prueba unitarias sobre los diferentes módulos de la aplicación.
 
-## Funcionalidades
+## Funcionalidades Core
 * Login.
 * Registro.
 * Crear avatar
