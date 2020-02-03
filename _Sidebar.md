@@ -10,7 +10,12 @@
     <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1">Sprint 1</a>
         <ol>
                 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Bit%C3%A1cora">Bitácora</a></li>
-                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Pruebas-exploratorias">Pruebas exploratorias</a></li>
+                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Pruebas-exploratorias">Pruebas exploratorias</a>
+                  <ul>
+                    <li><a href="">PrestaShop</a></li>
+                    <li><a href="">MyExpenses</a></li>
+                  </ul>
+                </li>
         </ol>    
     </li>    
 </ol>
