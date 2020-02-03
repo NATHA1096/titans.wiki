@@ -1,1 +1,14 @@
-MyExpenses
+Es una aplicación que permite el seguimiento de gastos e ingresos, directamente desde un teléfono móvil o tablet.
+
+**Tamaño:** 10M
+**Version actual:** 3.0.7.1
+**Requiere Android:** 4.1 y versiones posteriores
+
+- Hasta cinco cuentas con transferencias (también entre diferentes tipos de moneda)
+- Número ilimitado de plantillas y hasta tres planes para transacciones recurrentes
+- Las transacciones pueden ser agrupadas (por día, semana, mes y año) y filtradas
+- Exportar a QIF y CSV. Importar desde QIF
+- Los datos pueden protegerse con contraseña
+- Se puede personalizar el tema (oscuro y claro) y el tipo de letra
+- Reconciliación: Puede comparar fácilmente los estados de transacción con los recibos de banco
+- Widgets y accesos directos en su pantalla de inicio para introducir información rápidamente
