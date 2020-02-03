@@ -45,6 +45,7 @@ El usuario puede acceder a las configuraciones de sus avatar y de su perfil.
 
 * Crear equipo
 
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/equipo.PNG)
 El usuario puede crear un equipo con el que podrá establecer misiones y colaborar con las metas de sus hábitos.
 
 *  Invitar amigos al equipo
@@ -57,7 +58,7 @@ El usuario puede crear un equipo con el que podrá establecer misiones y colabor
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/miembros_equipo.PNG)
 
 * Invitar a una misión
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/inivitar_mision.PNG)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/invitar_mision.PNG)
 
 * Enviar mensaje a un miembro del equipo
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/mensaje_miembros_equipo.PNG)
