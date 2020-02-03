@@ -7,10 +7,10 @@
             <li><a href="https://github.com/NATHA1096/titans/wiki/MyExpenses">MyExpenses</a></li>
         </ul>
     </li>
-    <li><a href="">Sprint 1</a>
+    <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1">Sprint 1</a>
         <ol>
-                <li><a href="">Bitácora</a></li>
-                <li><a href="">Pruebas exploratorias</a></li>
+                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Bit%C3%A1cora">Bitácora</a></li>
+                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Pruebas-exploratorias">Pruebas exploratorias</a></li>
         </ol>    
     </li>    
 </ol>
