@@ -1,1 +1,16 @@
 ACA VAN LAS IMAGENS
+## Caracteristicas
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_equipamiento.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_establo.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Inventario_objetos.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios_publicos.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Gremios_chat_taberna.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios_descubre.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/inventario_equipamiento2.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tienda_temporada.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tienda_viajeros_del_tiempo.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tiendas_mercado.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tiendas_mercado2.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/tiendas_misiones.png)
