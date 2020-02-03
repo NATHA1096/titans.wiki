@@ -21,3 +21,17 @@ El repositorio cuenta con pruebas tipo Monkey que son una técnica en la que el 
 <img src="images/monkey-tests.JPG">
 
 ## **Funcionalidades Core:**
+
+-Agregar una nueva cuenta
+-Personalizar una cuenta existente
+-Agregar una nueva transacción
+-Agregar una nueva transferencia
+-Agregar un nuevo "split" o gasto compartido
+-Editar una transacción existente
+-Visualizar un histórico de las finanzas personales del usuario
+-Visualizar una distribución de las finanzas personales del usuario
+-Agrupar las finanzas personales del usuario según un criterio
+-Ordenar las finanzas personales del usuario según un criterio
+-Filtrar las finanzas personales del usuario según un criterio
+-Exportar las finanzas personales del usuario
+-Imprimir las finanzas personales del usuario
