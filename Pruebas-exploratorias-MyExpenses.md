@@ -38,3 +38,9 @@ Se puede visualizar el histórico de mis finanzas
 ![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/historico-finanzas.jpeg)
 Se pueden ordernar las finanzas por las siguientes opciones
 ![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/ordenar-finanzas.jpeg)
+Se puede modificar una transacción
+![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/modificar-transaccion.jpeg)
+Se puede exportar nuestras finanzas
+![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/presupuesto-johan.jpeg)
+![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/opcion-importar-2.jpeg)
+![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/descarga-importacion.jpeg)
