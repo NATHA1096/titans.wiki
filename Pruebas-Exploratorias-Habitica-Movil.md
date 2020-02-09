@@ -19,18 +19,21 @@ Al inicio la aplicación permite crear un avatar que va a representar al usuario
 
 Cuando se esta creando el perfil del usuario se pueden escoger los intereses dentro de los cuales se encuentran: Trabajo, Salud y Bienestar, Equipos, Creatividad, Hacer Ejercicio, Estudios, Tareas de casa.
 
-* Visualizar tareas:
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/pantallaPrincipal.jpg)
-
-La aplicación permite visualizar un dashboard con los hábitos, tareas diarias, tareas pendientes, recompensas del usuario y estaditicas.
-
-* Añadir tarea
-
+* Menu ajustes:
+La aplicación cuneta con un menu de ajustes el cual permite establecer las configuraciones que deseamos para nuestra aplicación incluyendo notificaciones, horarios o simplemente el lenguaje del entorno.
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Ajustes.jpg)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Ajustes2.jpg)
+* Visualizar tareas:
+La aplicación permite visualizar una pantalla de menu principal con los hábitos, tareas diarias, tareas pendientes, recompensas del usuario, estaditicas etc.
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/menuPrincipal.jpg)
+* Crea habito
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/crearHabito.jpg)
+* Logros obtenidos
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Logros.jpg)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Retos.jpg)
+* Estadisticas
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Estadisticas.jpg)
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Notificaciones.jpg)
+* Cosas por hacer
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/To-Do.jpg)
 La aplicación permite crear diferentes tipos de tareas. Estas se dividen en las siguientes categorias: Habito, Tarea Pendiente, Tarea diaria y Recompensa. 
 
@@ -43,9 +46,6 @@ El usuario puede acceder a las configuraciones de sus avatar y de su perfil.
 
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/equipo.jpg)
 El usuario puede crear un equipo con el que podrá establecer misiones y colaborar con las metas de sus hábitos.
-
-* Invitar a una misión
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/invitar_mision.PNG)
 
 * Crear un grupo
 
@@ -65,12 +65,13 @@ Esta es una funcionalidad paga de la aplicación en donde se pueden crear grupos
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Fiesta.jpg)
 
 * Desafios: Corresponden a eventos donde los jugadores compiten para obtener premios por finalizar una serie de tareas. Los desafíos a los cuales te has unido se encuentran bajo "Mis Desafíos" en el menú Desafíos, y todos los demás desafíos (públicos y de gremios) se encuentran bajo "Descubrir Desafíos".
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios.png)
-*Desafios descubre
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/Desafios_descubre.png)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Retos.jpg)
 
 * Tienda de articulos: Es una caracteristica que se debe desbloquear cuando el jugador hace clic en su primer Hábito positivo o completa su primera Diaria o Pendiente.
 
 Los artículos disponibles se pueden comprar con monedas de oro, e incluyen equipamiento y artículos especiales de eventos. Los colaboradores también encontrarán equipamiento adicional disponible para ellos. Las tiendas se dividen en tiendas de mercado, misiones, tienda de temporada y viajeros del tiempo.
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Tienda.jpg)
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Mascotas.jpg)
+* Notificaciones
+La pantalla de notificaciones nos brinda un estado de alguna eventualidad que este relacionada directamente con nuestro avatar.
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Notificaciones.jpg)
