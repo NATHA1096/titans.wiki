@@ -28,3 +28,6 @@ Para la instalación se requiere 8.0M de espacio en memoria además de tener el 
 * Gremios, en los cuales se puede discutir acerca de intereses similares y participar en desafíos grupales.
 ## Arquitectura
 La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools. La aplicación sigue la arquitectura de cliente-servidor, donde el servidor utiliza el framework Express.js corriendo en Node.js y el cliente está hecho con el framework Vue.js.
+![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/habiticaWeb.png)
+
+La arquitectura de esta aplicación se divide en un cliente y un servidor. En la parte del cliente se utiliza Vue.js. La parte del servidor esta construida con node.js y se también se utiliza express.js. Además se utiliza una base de datos no relacional que es Mongo DB.
