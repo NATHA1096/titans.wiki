@@ -6,7 +6,6 @@ La **arquitectura** de esta aplicación es Kotlin que corre sobre la máquina vi
 ## Contexto de ejecución del proceso de pruebas
 Para nuestro primer sprint llamado fase de exploración de pruebas se cuenta con 3 Ingenieros y 12 horas semanales cada uno, los recursos a nivel general son equipos Android, con 4 GB y 8G de RAM conectados a red 4G. Por otro lado se cuenta con  una maquina Asus con Windows 10 con 4gb de RAM y un procesador intel core i5.
 
-
 ## Objetivos del proceso de pruebas
 * Conocer la aplicación de una manera mas completa.
 * Encontrar puntos sensibles y vulnerables en las funcionalidades básicas.
@@ -24,6 +23,6 @@ Las funcionalidades que se identificaron fueron:
 * Alertas o notificaciones.
 
 ## Tipos y niveles de pruebas.
-Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin. Para las pruebas iniciales de nivel aceptación, se uso android MotoE4 PLUS, memoria de 16GB y 4GB de ram. Los tipos de prueba que estimamos son E2E por medio de Espresso, ya que es una herramienta ampliamente usada para Android, también queremos incursionar en pruebas de caja negra por unidad para validar componentes de la aplicación.
+Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin. Para las pruebas iniciales de nivel aceptación, se uso android MotoE4 PLUS, memoria de 16GB y 4GB de ram. Los tipos de pruebas que estimamos son E2E por medio de Espresso, ya que es una herramienta ampliamente usada para Android, también queremos incursionar en pruebas de caja negra por unidad para validar componentes de la aplicación.
 
 
