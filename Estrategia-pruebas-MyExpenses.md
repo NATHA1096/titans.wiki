@@ -23,13 +23,10 @@ Las pruebas son exploratorias con el fin de reconocer los puntos mas relevantes 
 1 horas máquina (instalación y exploración)
 La máquina que se utilizó para instalar la aplicación fue la siguiente:
 
-Xiaomi Mi A1 con las siguientes especificaciones técnicas:
-Android Oreo
-Procesador: Qualcomm Snapdragon 625 2.0GHz octa-core Cortex A53 14nm FinFET
-RAM: 4 GB
-SSD: 64 GB
+Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB
+MOTO E4 PLUS, Procesador Mediatek MT6737, RAM 3Gb, SSD 16GB
 
-Hardware: 4 equipos portátiles.
+Hardware: 2 equipos portátiles.
 Software: Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.
 Recurso Humano: 4 ingenieros de pruebas.
 Tiempo: 30 horas total equipo pruebas por semana
@@ -49,6 +46,5 @@ Tiempo: 30 horas total equipo pruebas por semana
 * Filtrar las finanzas personales del usuario según un criterio
 * Exportar las finanzas personales del usuario
 * ## Tipos y niveles de pruebas
-N1: Pruebas manuales de instalación y despliegue, por cada una de las personas del equipo de pruebas.
-N2: Pruebas de aceptación se iniciará con pruebas exploratorias manuales, y estarán a cargo de cada uno de los integrantes del equipo de pruebas con un navegador de internet diferente y sobre diferentes dispositivos móviles cada uno con sistema operativo Android.
-N3: Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas end-to-end automáticas en las herramientas cypress para ghost y otra herramienta (aún por definir) para MyExpenses y Calendula.
+Se van a realizar pruebas de sistema, se iniciará con pruebas exploratorias, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin. Para las pruebas exploratorias, se uso android MotoE4 PLUS, memoria de 16GB y 4GB de ram. Los tipos de pruebas que estimamos son E2E por medio de Espresso, ya que es una herramienta ampliamente usada para Android, también queremos incursionar en pruebas de caja negra por unidad para validar componentes de la aplicación.
+
