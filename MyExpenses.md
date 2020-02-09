@@ -72,6 +72,7 @@ Las herramientas usadas para la construcción de esta aplicación son:
 <img src="images/monkey-tests.JPG">
 <br>
 <br>
+
 **Modelo de datos de la aplicación:**
 
 <img src="images/modelo-datos-myexpenses.JPG">
