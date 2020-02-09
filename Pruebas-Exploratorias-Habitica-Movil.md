@@ -44,7 +44,7 @@ El usuario puede acceder a las configuraciones de sus avatar y de su perfil.
 
 * Crear equipo
 
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/equipo.jpg)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Equipo.jpg)
 El usuario puede crear un equipo con el que podrá establecer misiones y colaborar con las metas de sus hábitos.
 
 * Crear un grupo
