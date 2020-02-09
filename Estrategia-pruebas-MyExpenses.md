@@ -17,8 +17,7 @@ Version actual: 3.0.7.1
 Requiere Android: 4.1 y versiones posteriores
 
 * ## Contexto de ejecución
-Contexto de ejecución del proceso de pruebas
-Las pruebas en esta primera etapa son exploratorias con el fin de conocer lo que ofrece la aplicación. Es por esto que no se hace uso de herramientas automatizadas sino que se realiza un proceso manual de instalación y exploración. A continuación se listan los recursos destinadas para esto:
+Las pruebas son exploratorias con el fin de reconocer los puntos mas relevantes de la aplicación. Es por esto que no se hace uso de herramientas automatizadas sino que se realiza un proceso manual de instalación y exploración. A continuación se listan los recursos destinadas para esto:
 
 2 horas persona (instalación y exploración)
 1 horas máquina (instalación y exploración)
@@ -31,12 +30,9 @@ RAM: 4 GB
 SSD: 64 GB
 * ## Objetivos del proceso de pruebas
 * Diseñar y desarrollar un sistema que permita ejecutar diferentes tipos de pruebas a las aplicaciones seleccionadas.
-Objetivos del proceso de pruebas
-El primer objetivo es reconocer la aplicación. Esto implica realizar pruebas exploratorias donde se pueda identificar mejor el funcionamiento de la aplicación.
-
-Además de esto, se puede ver que al tratarse de una aplicación para el manejo de las finanzas personales, es importante asegurar la precisión de la información almacenada y calculada para el usuario.
-
-Por último, se espera que el usuario tengo acceso de forma intuitiva a todas las funcionalidades que ofrece la aplicación. Así que poder probar la UI/UX de la aplicación ayudaría a los usuarios a sacar el mayor provecho de la aplicación sobre sus finanzas personales.
+* Realizar pruebas exploratorias lo cual nos permitirá identificar acertadamente el funcionamiento de la aplicación.
+* Encontrar puntos sensibles y vulnerables en las funcionalidades básicas.
+* No estamos interesados en hacer una cobertura total sino en probar correctamente funcionalidades básicas y gruesas.
 
 Presupuesto del proceso de pruebas
 
