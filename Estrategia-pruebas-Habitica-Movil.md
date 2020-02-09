@@ -1,6 +1,7 @@
 # Estrategia de pruebas
 ## Descripción de la aplicación
-Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles. La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como manejador de paquetes y Android-tools.
+Habitica es un gestor de tareas que nos permite cumplir nuestros objetivos diarios como si fuera un juego de rol. Subiremos de nivel al cumplir tareas, tendremos nuestro propio avatar personalizado. Al cumplir con las tareas pendientes de nuestra vida real conseguiremos mejoras en la armadura, mascotas, habilidades e incluso misiones. La aplicación divide cuatro secciones. Hábitos para aquellas tareas del día a día como hacer deporte. Diarias es la zona al estilo diario de nuestras acciones. Por To-do, son las tareas pendientes. Y recompensa es el lugar donde nos darán oro por haber cumplir las tareas. 
+La **arquitectura **de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools.
 
 ## Contexto de ejecución del proceso de pruebas
 Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas semanales cada uno, los recursos a nivel de equipos son a nivel general celulares Android, con 4 GB de RAM conectados a red 4G.
