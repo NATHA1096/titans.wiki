@@ -8,26 +8,21 @@ La ultima versión de la aplicación es 2.4.3(2367) del 5 de Febrero de 2020, re
 ## Instalación:
 Para la instalación se requiere 8.0M de espacio en memoria además de tener el ANDROID SDK Android SDK Build-Tools 28.0.2 y el uso de un gradle para el manejo de dependencias
 
-
-
-## Funcionalidades Core
+## Funcionalidades Basicas
+* Registro de nuevo usuario.
 * Login.
-* Registro.
-* Crear avatar
-* Añadir intereses
-* Visualizar tareas
-* Añadir tarea. Se tienen cuatro tipos: Habito, tarea pendiente, tarea diaria y recompensa.
-* Realizar búsqueda de tareas.
-* Visualizar perfil.
+* Editar perfil
+* Agregar intereses
+* Observar tareas
+* Crear avatar.
+* Cuenta con los siguientes tipos de actividad para agregar tareas: Habito, tarea pendiente, tarea diaria y recompensa.
+* Búsqueda de tareas.
 * Crear equipo.
-* Invitar amigos a un equipo.
-* Editar equipo.
-* Visualizar miembros del equipo.
+* Invitar contactos a hacer parte del equipo.
+* Editar características del equipo.
 * Invitar a una misión.
-* Enviar mensajes a miembros del equipo.
-* Crear un grupo. (Opción paga) Se pueden crear grupos para el manejo de tareas, de roles y obtener más beneficios.
-* Obtener ayuda. (Sección de ayuda con preguntas frecuentes).
+* Crear un grupo. Es posible crear grupos para el manejo de tareas pero esta opción es paga.
+* Obtener ayuda. (Preguntas frecuentes).
+* Tiendas.
 * Inventarios de los objetos obtenidos por medio de desafíos.
-* Tiendas, las cuales se desbloquean cuando el jugador hace clic en su primer hábito positivo o completa su primera Diaria o Pendiente.
-* Gremios, los cuales son grupos sociales que permiten a los jugadores de Habitica discutir acerca de intereses similares y participar en desafíos grupales.
-* Los desafíos son retos de los cuales se puede hacer parte de manera individual o grupal por medio de los gremios.
+* Gremios, en los cuales se puede discutir acerca de intereses similares y participar en desafíos grupales.
