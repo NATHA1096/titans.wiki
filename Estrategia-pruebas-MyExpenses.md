@@ -1,6 +1,8 @@
 # Estrategias de pruebas My Expenses
 * ## Descripción
-Es una aplicación que permite el seguimiento de gastos e ingresos, directamente desde un teléfono móvil o tablet. Es totalmente nativa en Android escrita en Java y usando como base el Android SDK con su respectivas librerías que son open source, las cuales se mencionan a continuación: 
+MyExpenses es una aplicación móvil que permite gestionar las finanzas de sus usuarios. Esta permite generar diferentes cuentas y presupuestos según la necesidades. Se pueden agregar gastos o ingresos en fechas especificas o programar según fechas preestablecidas. Además permite integrar estos eventos con el calendario personal para que el usuario obtenga recordatorios de estos.
+
+Es totalmente nativa en Android escrita en Java y usando como base el Android SDK con su respectivas librerías que son open source, las cuales se mencionan a continuación: 
 * StickyListHeaders
 * Itext
 * MPAndroidChart
