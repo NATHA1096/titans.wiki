@@ -21,13 +21,13 @@ Cuando se esta creando el perfil del usuario se pueden escoger los intereses den
 
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/pantallaPrincipal.jpg)
 * Menu ajustes:
-La aplicación cuneta con un menu de ajustes el cual permite establecer las configuraciones que deseamos para nuestra aplicación incluyendo notificaciones, horarios o simplemente el lenguaje del entorno.
+La aplicación cuenta con un menu de ajustes el cual permite establecer las configuraciones que deseamos para nuestra aplicación incluyendo notificaciones, horarios o simplemente el lenguaje del entorno.
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Ajustes.jpg)
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Ajustes2.jpg)
 * Visualizar tareas:
 La aplicación permite visualizar una pantalla de menu principal con los hábitos, tareas diarias, tareas pendientes, recompensas del usuario, estaditicas etc.
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/menuPrincipal.jpg)
-* Crea habito
+* Crear habito
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/crearHabito.jpg)
 * Logros obtenidos
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Logros.jpg)
