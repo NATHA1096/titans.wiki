@@ -3,10 +3,10 @@
 **[30/01/20]** 
 * Reunión del equipo para establecer las entregas de este primer micro sprint
 * Creación del repositorio y de la wiki
-* Se revisaron las aplicaciones en las que podiamos trabajar
+* Se revisaron las aplicaciones en las que podíamos trabajar
 
 **[31/01/20]**
-* Se decidió las 2 aplicaciones que ibamos a trabajar(PrestaShop y MyExpenses)
+* Se decidió las 2 aplicaciones que vamos a trabajar(Habitica y MyExpenses)
 * División de tareas
 * Instalación y entendimiento de las aplicaciones
 
@@ -16,3 +16,20 @@
 **[02/02/20]**
 * Estructuración de la wiki
 
+## Micro Sprint 2
+**[06/02/20]** 
+* Definición de la tercera aplicación sobre la que se va a trabajar(Habitica móvil)
+
+**[07/02/20]**
+* Reunión para definir los entregables de la semana.
+* Distribución de responsabilidades para la entrega.
+
+**[08/02/20]**
+* Comienzo de pruebas exploratorias de Habitica móvil.
+* Definifición de las estrategias de pruebas.
+* Definición arquitectura de nuestra solución.
+
+**[09/02/20]**
+* Consolidación de las tareas asignadas.
+* Documentación en la wiki.
+* Grabación del vídeo con tareas MS1 y MS2.
