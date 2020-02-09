@@ -20,7 +20,7 @@ Al inicio la aplicación permite crear un avatar que va a representar al usuario
 Cuando se esta creando el perfil del usuario se pueden escoger los intereses dentro de los cuales se encuentran: Trabajo, Salud y Bienestar, Equipos, Creatividad, Hacer Ejercicio, Estudios, Tareas de casa.
 
 * Visualizar tareas:
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica Android imagenes/pantalla principal.jpg)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/pantallaPrincipal.jpg)
 
 La aplicación permite visualizar un dashboard con los hábitos, tareas diarias, tareas pendientes y recompensas del usuario.
 
