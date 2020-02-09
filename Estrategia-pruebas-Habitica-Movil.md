@@ -20,3 +20,9 @@ Seguimiento del proceso.
 Alertas.
 1.5 Tipos y niveles de pruebas.
 Las pruebas iniciales que se realizaron fueron exploratorias, de nivel aceptación en condiciones reales y celulares personales, se uso android Huawei P9 PLUS, memoria de 32GB y 4GB de ram. Se realizara pruebas de caja blanca: unidad e integración para validar los componentes de la aplicación. Pruebas E2E con Espresso, teniendo en cuenta que está aplicación está desarrollada en Android
+
+Contexto de ejecución del proceso de pruebas
+Contamos con 1,5 horas máquina y persona para ejecutar las pruebas, lo cual creemos es más que suficiente. Para esta aplicación, no contaremos con presupuesto monetario. Las pruebas se correrán en un Windows 10 con 4gb de RAM y un procesador intel core i5 @ 2.30GHz, y se harán sobre la aplicación que está en producción. Utilizaremos el framework de Cypress para escribir las pruebas.
+
+Objetivos del proceso de pruebas
+Nuestro principal objetivo en esta prueba es encontrar defectos funcionales que puedan ocurrir al seguir flujos poco comunes. No nos interesa la cobertura ni que sea rápido.
