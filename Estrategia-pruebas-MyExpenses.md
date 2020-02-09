@@ -17,19 +17,13 @@ Version actual: 3.0.7.1
 Requiere Android: 4.1 y versiones posteriores
 
 * ## Contexto de ejecución
-Las pruebas son exploratorias con el fin de reconocer los puntos mas relevantes de la aplicación. Es por esto que no se hace uso de herramientas automatizadas sino que se realiza un proceso manual de instalación y exploración. A continuación se listan los recursos destinadas para esto:
-
-2 horas persona (instalación y exploración)
-1 horas máquina (instalación y exploración)
-La máquina que se utilizó para instalar la aplicación fue la siguiente:
-
+A continuación se listan los recursos destinados:
+* La móviles que tenemos para realizar nuestras pruebas son los siguientes
 Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB
 MOTO E4 PLUS, Procesador Mediatek MT6737, RAM 3Gb, SSD 16GB
-
-Hardware: 2 equipos portátiles.
-Software: Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.
-Recurso Humano: 4 ingenieros de pruebas.
-Tiempo: 30 horas total equipo pruebas por semana
+* Hardware: 2 equipos portátiles Windows 10.
+* Recurso Humano: 3 ingenieros de pruebas.
+* Tiempo: 21 horas total equipo pruebas por semana (7 horas por cada ingeniero).
 * ## Objetivos del proceso de pruebas
 * Diseñar y desarrollar un sistema que permita ejecutar diferentes tipos de pruebas a las aplicaciones seleccionadas.
 * Realizar pruebas exploratorias lo cual nos permitirá identificar acertadamente el funcionamiento de la aplicación.
