@@ -1,6 +1,19 @@
-Es una aplicación OpenSource que tiene versión web y móvil. Permite a los usuarios llevar control de sus hábitos a través de diferentes retos y que su avatar afronta. 
+Es una aplicación OpenSource que tiene versión web y móvil. Permite a los usuarios llevar control de sus hábitos a través de diferentes retos y que su avatar afronta. Al registrar las tareas las convierte en un desafío donde las personas van ganando poderes por cumplir con sus tareas.
 
 https://github.com/HabitRPG/habitica
+
+## Versión:
+La ultima versión de la aplicación es 2.0.3 del 16 de Agosto de 2019, requiere android 5.0 o versiones posteriores
+
+## Seguridad:
+En cuanto a la seguridad la aplicación cuenta con autenticación por medio de usuario y contraseña, se integra con las API de Facebook y Google, cuenta con un API propio que permite interacturar con aplicaciones de terceros a través del No. de usuario y un Token
+
+## Notificaciones
+Permite personalizar la recepción de notificaciones con respecto a los mensajes privados, los desafios, las gemas, las invitaciones a las party, entre otras, así mismo, permite establecer un recordatorio diario para la realización de las tareas.
+
+## Instalación:
+Para la instalación se requiere tener el ANDROID SDK Android SDK Build-Tools 27.0.3 Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 5.6.
+
 
 ## Caracteristicas
 
