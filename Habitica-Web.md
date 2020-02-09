@@ -28,12 +28,12 @@ Para la instalación de esta aplicación web utilizamos docker y seguimos los pa
 * Gremios, los cuales son grupos sociales que permiten a los jugadores de Habitica discutir acerca de intereses similares y participar en desafíos grupales.
 * Los desafíos son retos de los cuales se puede hacer parte de manera individual o grupal por medio de los gremios.
 
-# Arquitectura
+## Arquitectura
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/habiticaWeb.png)
 
 La arquitectura de esta aplicación se divide en un cliente y un servidor. En la parte del cliente se utiliza Vue.js. La parte del servidor esta construida con node.js y se también se utiliza express.js. Además se utiliza una base de datos no relacional que es Mongo DB.
 
-# Funcionalidades Core
+## Funcionalidades Core
 * Registro.
 * Crear avatar
 * Añadir intereses
