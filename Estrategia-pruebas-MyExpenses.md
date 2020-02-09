@@ -29,6 +29,8 @@ A continuación se listan los recursos destinados:
 </tr>
 </tbody>
 </table>
+
+
 * Hardware: 2 equipos portátiles Windows 10.
 * Recurso Humano: 3 ingenieros de pruebas.
 * Tiempo: 21 horas total equipo pruebas por semana (7 horas por cada ingeniero).
