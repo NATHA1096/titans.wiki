@@ -1,10 +1,11 @@
 # Estrategia de pruebas
 ## Descripción de la aplicación
-Habitica es un gestor de tareas que nos permite cumplir nuestros objetivos diarios como si fuera un juego de rol. Subiremos de nivel al cumplir tareas, tendremos nuestro propio avatar personalizado. Al cumplir con las tareas pendientes de nuestra vida real conseguiremos mejoras en la armadura, mascotas, habilidades e incluso misiones. La aplicación divide cuatro secciones. Hábitos para aquellas tareas del día a día como hacer deporte. Diarias es la zona al estilo diario de nuestras acciones. Por To-do, son las tareas pendientes. Y recompensa es el lugar donde nos darán oro por haber cumplir las tareas. 
+Habitica es un gestor de tareas que nos permite cumplir nuestros objetivos diarios como si fuera un juego de rol. la idea es subir de nivel al cumplir tareas, tendremos nuestro propio avatar personalizado. Al cumplir con las tareas pendientes de nuestra vida real conseguiremos mejoras en la armadura, mascotas, habilidades e incluso misiones. La aplicación se divide cuatro secciones. Hábitos para aquellas tareas del día a día como hacer deporte. Diarias es la zona al estilo diario de nuestras acciones. To-do, son las tareas pendientes. Y recompensa es el lugar donde nos darán incentivos por haber cumplir las tareas. 
 La **arquitectura **de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools.
 
 ## Contexto de ejecución del proceso de pruebas
-Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas semanales cada uno, los recursos a nivel de equipos son a nivel general celulares Android, con 4 GB de RAM conectados a red 4G.
+Para nuestro primer sprint llamado fase de exploración de pruebas se cuenta con 3 Ingenieros y 12 horas semanales cada uno, los recursos a nivel general son equipos Android, con 4 GB y 8G de RAM conectados a red 4G. Por otro lado se cuenta con El recurso para las pruebas es una maquina Asus, con 8 GB de RAM, procesador core i5.
+
 
 ## Objetivos del proceso de pruebas
 Entender el funcionamiento y servicios de la aplicación.
