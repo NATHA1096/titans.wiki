@@ -26,3 +26,4 @@ Para la instalación se requiere 8.0M de espacio en memoria además de tener el 
 * Tiendas.
 * Inventarios de los objetos obtenidos por medio de desafíos.
 * Gremios, en los cuales se puede discutir acerca de intereses similares y participar en desafíos grupales.
+## Arquitectura
