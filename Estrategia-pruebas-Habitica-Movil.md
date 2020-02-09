@@ -4,7 +4,7 @@ Habitica es un gestor de tareas que nos permite cumplir nuestros objetivos diari
 La **arquitectura** de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools. La aplicación sigue la arquitectura de cliente-servidor, donde el servidor utiliza el framework Express.js corriendo en Node.js y el cliente está hecho con el framework Vue.js.
 
 ## Contexto de ejecución del proceso de pruebas
-Para nuestro primer sprint llamado fase de exploración de pruebas se cuenta con 3 Ingenieros y 12 horas semanales cada uno, los recursos a nivel general son equipos Android, con 4 GB y 8G de RAM conectados a red 4G. Por otro lado se cuenta con  una maquina Asus con Windows 10 con 4gb de RAM y un procesador intel core i5.
+Para nuestro primer sprint llamado fase de exploración de pruebas se cuenta con 3 Ingenieros y 4 horas semanales cada uno, los recursos a nivel general son equipos Android, con 4 GB y 8G de RAM conectados a red 4G. Por otro lado se cuenta con  una maquina Asus con Windows 10 con 4gb de RAM y un procesador intel core i5.
 
 ## Objetivos del proceso de pruebas
 * Conocer la aplicación de una manera mas completa.
