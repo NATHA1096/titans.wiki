@@ -6,7 +6,7 @@
         <ul>
             <li><a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web">Habitica Web</a></li>
             <li><a href="https://github.com/NATHA1096/titans/wiki/MyExpenses">MyExpenses</a></li>
-            <li><a href="">Habitica Móvil</a></li>
+            <li><a href="https://github.com/NATHA1096/titans/wiki/Habitica-Movil">Habitica Móvil</a></li>
         </ul>
     </li>
     <li><a href="">Arquitectura de la solución</a></li>
