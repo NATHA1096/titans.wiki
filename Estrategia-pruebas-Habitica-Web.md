@@ -21,7 +21,12 @@ Base de Datos: Mongo DB
   de documentación del proceso y resultado de las 
   pruebas.
   
-  Además se cuenta con XX maquinas.
+  Además se cuenta con con las siguientes maquinas para realizar las pruebas.
+  | Especificaciones |
+  |----|
+  | Dell Intel Core i7, RAM 16GB, 64 bit, Windows |
+  | Asus Intel Core i5, RAM 8GB, 64 bit, Windows |
+  | Asus Intel Core i7, RAM 8GB, 64 bit, Windows |
 
   Las pruebas se van a realizar sobre dos navegadores 
   distintos(Chrome y Firefox) en sus últimas versiones. 
@@ -38,4 +43,4 @@ Base de Datos: Mongo DB
   * Añadir tarea. Se tienen cuatro tipos: Habito, tarea pendiente, tarea diaria y recompensa.
   * Realizar búsqueda de tareas.
 * ## Tipos y niveles de pruebas
-Para este primer sprint se van a realizar pruebas de aceptación, utilizando las pruebas exploratorias.
+Para este primer sprint se van a realizar pruebas de aceptación, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress y Puppeteer + Jest.
