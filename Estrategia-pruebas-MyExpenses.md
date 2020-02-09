@@ -35,7 +35,7 @@ A continuación se listan los recursos destinados:
 
 * Hardware: 2 equipos portátiles Windows 10 core i5.
 * Recurso Humano: 3 ingenieros de pruebas.
-* Tiempo: 21 horas total equipo pruebas por semana (7 horas por cada ingeniero).
+* Tiempo: 12 horas total equipo pruebas por semana (4 horas por cada ingeniero).
 * ## Objetivos del proceso de pruebas
 * Diseñar y desarrollar un sistema que permita ejecutar diferentes tipos de pruebas a las aplicaciones seleccionadas.
 * Realizar pruebas exploratorias lo cual nos permitirá identificar acertadamente el funcionamiento de la aplicación.
