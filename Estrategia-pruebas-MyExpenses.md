@@ -28,18 +28,16 @@ Android Oreo
 Procesador: Qualcomm Snapdragon 625 2.0GHz octa-core Cortex A53 14nm FinFET
 RAM: 4 GB
 SSD: 64 GB
-* ## Objetivos del proceso de pruebas
-* Diseñar y desarrollar un sistema que permita ejecutar diferentes tipos de pruebas a las aplicaciones seleccionadas.
-* Realizar pruebas exploratorias lo cual nos permitirá identificar acertadamente el funcionamiento de la aplicación.
-* Encontrar puntos sensibles y vulnerables en las funcionalidades básicas.
-* No estamos interesados en hacer una cobertura total sino en probar correctamente funcionalidades básicas y gruesas.
-
-Presupuesto del proceso de pruebas
 
 Hardware: 4 equipos portátiles.
 Software: Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.
 Recurso Humano: 4 ingenieros de pruebas.
 Tiempo: 30 horas total equipo pruebas por semana
+* ## Objetivos del proceso de pruebas
+* Diseñar y desarrollar un sistema que permita ejecutar diferentes tipos de pruebas a las aplicaciones seleccionadas.
+* Realizar pruebas exploratorias lo cual nos permitirá identificar acertadamente el funcionamiento de la aplicación.
+* Encontrar puntos sensibles y vulnerables en las funcionalidades básicas.
+* No estamos interesados en hacer una cobertura total sino en probar correctamente funcionalidades básicas y gruesas.
 * ## Funcionalidades a probar
 * Agregar una nueva cuenta
 * Personalizar una cuenta existente
