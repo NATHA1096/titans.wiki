@@ -19,8 +19,16 @@ Requiere Android: 4.1 y versiones posteriores
 * ## Contexto de ejecución
 A continuación se listan los recursos destinados:
 * La móviles que tenemos para realizar nuestras pruebas son los siguientes
-Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB
-MOTO E4 PLUS, Procesador Mediatek MT6737, RAM 3Gb, SSD 16GB
+<table>
+<tbody>
+<tr>
+<td>Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB</td>
+</tr>
+<tr>
+<td>MOTO E4 PLUS, Procesador Mediatek MT6737, RAM 3Gb, SSD 16GB</td>
+</tr>
+</tbody>
+</table>
 * Hardware: 2 equipos portátiles Windows 10.
 * Recurso Humano: 3 ingenieros de pruebas.
 * Tiempo: 21 horas total equipo pruebas por semana (7 horas por cada ingeniero).
