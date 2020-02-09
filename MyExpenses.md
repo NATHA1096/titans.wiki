@@ -33,3 +33,5 @@ El repositorio cuenta con pruebas tipo Monkey que son una técnica en la que el 
 * Ordenar las finanzas personales del usuario según un criterio
 * Filtrar las finanzas personales del usuario según un criterio
 * Exportar las finanzas personales del usuario
+
+## **Arquitectura:**
