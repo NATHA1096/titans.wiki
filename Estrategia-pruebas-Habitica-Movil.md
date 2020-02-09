@@ -24,6 +24,6 @@ Las funcionalidades que se identificaron fueron:
 * Alertas o notificaciones.
 
 ## Tipos y niveles de pruebas.
-Las pruebas iniciales que se realizaron fueron exploratorias, de nivel aceptación en condiciones reales y celulares personales, se uso android Huawei P9 PLUS, memoria de 32GB y 4GB de ram. Se realizara pruebas de caja blanca: unidad e integración para validar los componentes de la aplicación. Pruebas E2E con Espresso, teniendo en cuenta que está aplicación está desarrollada en Android
+Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin. Para las pruebas iniciales de nivel aceptación, se uso android MotoE4 PLUS, memoria de 16GB y 4GB de ram. Los tipos de prueba que estimamos son E2E por medio de Espresso, ya que es una herramienta ampliamente usada para Android, también queremos incursionar en pruebas de caja negra por unidad para validar componentes de la aplicación.
 
 
