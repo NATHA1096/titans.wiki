@@ -9,6 +9,7 @@
             <li><a href="">Habitica Móvil</a></li>
         </ul>
     </li>
+    <li><a href="">Arquitectura de la solución</a></li>
     <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1">Sprint 1</a>
         <ol>                
                 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Pruebas-exploratorias">Pruebas exploratorias</a>
@@ -18,6 +19,7 @@
                     <li><a href="">Habitica Móvil</a></li>
                   </ul>
                 </li>
+                <li><a href="">Estrategia de pruebas</a>
         </ol>    
     </li>    
 </ol>
