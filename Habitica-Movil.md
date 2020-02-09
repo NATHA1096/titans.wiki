@@ -3,21 +3,12 @@ Es una aplicación OpenSource que tiene versión web y móvil. Permite a los usu
 https://github.com/HabitRPG/habitica
 
 ## Versión:
-La ultima versión de la aplicación es 2.0.3 del 16 de Agosto de 2019, requiere android 5.0 o versiones posteriores
-
-## Seguridad:
-En cuanto a la seguridad la aplicación cuenta con autenticación por medio de usuario y contraseña, se integra con las API de Facebook y Google, cuenta con un API propio que permite interacturar con aplicaciones de terceros a través del No. de usuario y un Token
-
-## Notificaciones
-Permite personalizar la recepción de notificaciones con respecto a los mensajes privados, los desafios, las gemas, las invitaciones a las party, entre otras, así mismo, permite establecer un recordatorio diario para la realización de las tareas.
+La ultima versión de la aplicación es 2.4.3(2367) del 5 de Febrero de 2020, requiere android 5.0 o versiones posteriores
 
 ## Instalación:
-Para la instalación se requiere tener el ANDROID SDK Android SDK Build-Tools 27.0.3 Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 5.6.
+Para la instalación se requiere 8.0M de espacio en memoria además de tener el ANDROID SDK Android SDK Build-Tools 28.0.2 y el uso de un gradle para el manejo de dependencias
 
 
-## Caracteristicas
-
-Para la instalación de esta aplicación web utilizamos docker y seguimos los pasos de instalación que se encuentran en el repositorio. Además pudimos observar que esta desarrollada con node JS y express en la parte del servidor. Y el cliente esta desarrollado en Vue.js. En ambos lados se realizan prueba unitarias sobre los diferentes módulos de la aplicación.
 
 ## Funcionalidades Core
 * Login.
