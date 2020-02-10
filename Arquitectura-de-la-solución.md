@@ -1,5 +1,4 @@
 ## Modelo de despliegue
-
 ![](https://github.com/NATHA1096/titans/blob/master/images/arquitectura/diagrama-despliegue.jpeg)
 
 <table>
@@ -39,7 +38,8 @@
 </tbody>
 </table>
 
-
+<br>
+<br>
 ## Modelo de componentes
 
 ![](https://github.com/NATHA1096/titans/blob/master/images/arquitectura/diagrama-componentes.jpeg)
