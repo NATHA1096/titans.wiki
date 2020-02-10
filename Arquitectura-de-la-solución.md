@@ -6,7 +6,7 @@ La infraestructura va a estar desplegada en AWS. En una instancia EC2 se va inst
 
 La aplicación web tendrá una conexión a la colas SQS en donde enviará el mensaje de la solicitud. Dicho mensaje será accedido por el Dispatcher que se encarga de distribuirlo entre los workers que tiene la responsabilidad de atender las solicitudes del tipo de prueba. Una vez atendido el mensaje, el worker realizará la preparación del ambiente para la posterior ejecución del script de la prueba. Cada worker que opera tiene asignada una herramienta en la cual se especializa para ejecutar las pruebas. Una vez se ha realizado el proceso de ejecución, la herramienta devolverá la información del resultado de ejecución, y será almacenado en S3 para al final ser consumido por el módulo de consultar resultados.
 
-La aplicación web va ser realizada en Angular (Solicitudes/Resultados), mientras que el backend seré desarrollado en NodeJS (Crear Solicitud y Consultar Resultados)
+La aplicación web va ser realizada en Angular (Solicitudes/Resultados), mientras que el backend será desarrollado en NodeJS (Crear Solicitud y Consultar Resultados)
 
 ![](https://github.com/NATHA1096/titans/blob/master/images/arquitectura/diagrama-despliegue.jpeg)
 
