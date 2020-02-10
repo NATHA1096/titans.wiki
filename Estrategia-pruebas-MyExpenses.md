@@ -34,11 +34,13 @@ A continuación se listan los recursos destinados:
 
 
 * Hardware:
+
 | Especificaciones |
 |----|
 | Dell Intel Core i7, RAM 16GB, 64 bit, Windows |
 | Asus Intel Core i5, RAM 8GB, 64 bit, Windows |
 | Asus Intel Core i7, RAM 8GB, 64 bit, Windows |
+
 * Recurso Humano: 3 ingenieros de pruebas.
 * Tiempo: 12 horas total equipo pruebas por semana (4 horas por cada ingeniero).
 * ## Objetivos del proceso de pruebas
