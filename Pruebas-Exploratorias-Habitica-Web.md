@@ -1,4 +1,16 @@
-Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A continuación se muestran las imágenes de las principales funcionalidades junto con una pequeña descripción.
+## Diagrama de navegación 
+
+Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar o registrarse por la página web. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas.
+
+![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/diagrama_navegacion_habitica_web.png)
+
+
+***
+
+El camino de inicio siempre comienza por el login o el registro del usuario. Posteriormente se va a encontrar un dashboard con los hábitos, tareas pendientes, recompensas o desafíos. En este dashboard se pueden realizar filtros para encontrar la tarea deseada, y adicionalmente se pueden crear unas tareas. En la parte superior de la pantalla se cuenta con una barra de navegación en donde se encuentran las siguientes categorías: Tareas, Inventario, Tiendas, Equipo, Gremios, Grupo, Desafíos y Ayuda. En la siguiente sección se explica con mayor detalle cada una de estas secciones de la aplicación. 
+
+
+## Mayor detalle sobre funcionalidades
 
 * Login:
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/login.PNG)
