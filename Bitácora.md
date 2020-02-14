@@ -33,3 +33,16 @@
 * Consolidación de las tareas asignadas.
 * Documentación en la wiki.
 * Grabación del vídeo con tareas MS1 y MS2.
+
+## Micro Sprint 3
+**[11/02/20]** 
+* Revisión de los comentarios por parte del tutor.
+* Definición de tareas para la entrega del Sprint 1.
+
+**[13/02/20]** 
+* Ajustes en la arquitectura.
+* Ajustes en diagramas de navegación. 
+* Primera sesión para compartir ideas sobre la implementación de la aplicación de pruebas y futuros pasos. 
+
+**[14/02/20]
+* Consolidación detalles finales para sustentación y entrega del primer Sprint.
