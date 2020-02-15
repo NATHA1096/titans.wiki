@@ -2,7 +2,7 @@
 
 Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar por la aplicación móvil. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas. El camino de inicio comienza por la personalización de la app:
 
-![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/Flujo-MyExpenses.jpeg)
+![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/Flujo-MyExpenses.jpg)
 
 
 ***
