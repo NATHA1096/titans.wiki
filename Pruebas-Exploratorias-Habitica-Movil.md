@@ -75,3 +75,5 @@ Los artículos disponibles se pueden comprar con monedas de oro, e incluyen equi
 * Notificaciones
 La pantalla de notificaciones nos brinda un estado de alguna eventualidad que este relacionada directamente con nuestro avatar.
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Notificaciones.jpg)
+* Flujo de la prueba exploratoria
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/flujoHabiticaMovil.png)
