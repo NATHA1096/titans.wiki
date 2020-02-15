@@ -1,4 +1,7 @@
-Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A continuación se muestran las imágenes de las principales funcionalidades junto con una pequeña descripción.
+* Diagrama de navegación:
+En las pruebas exploratorias se identificaron flujos desde el menú principal y el dashboard de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar o registrarse desde la pantalla principal de la aplicación. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas.
+
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/flujoHabiticaMovil.png)
 
 * Login:
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/login.PNG)
@@ -75,5 +78,3 @@ Los artículos disponibles se pueden comprar con monedas de oro, e incluyen equi
 * Notificaciones
 La pantalla de notificaciones nos brinda un estado de alguna eventualidad que este relacionada directamente con nuestro avatar.
 ![alt text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/Notificaciones.jpg)
-* Flujo de la prueba exploratoria
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/flujoHabiticaMovil.png)
