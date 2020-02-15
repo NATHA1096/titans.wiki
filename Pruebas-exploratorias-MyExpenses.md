@@ -1,3 +1,14 @@
+## Diagrama de navegación 
+
+Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar por la aplicación móvil. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas. El camino de inicio comienza por la personalización de la app:
+
+![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/Flujo-MyExpenses.jpeg)
+
+
+***
+
+## Mayor detalle sobre funcionalidades
+
 La instalación de esta aplicación es sencilla pues esta se encuentra disponible para descargar directamente en la tienda Google Play de Android. La máquinas que se utilizaron para instalar la aplicación fueron las siguientes:
 * Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB
 * MOTO E4 PLUS, Procesador Mediatek MT6737, RAM 3Gb, SSD 16GB
