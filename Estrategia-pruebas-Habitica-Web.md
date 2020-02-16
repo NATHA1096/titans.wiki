@@ -43,4 +43,4 @@ Base de Datos: Mongo DB
   * Añadir tarea. Se tienen cuatro tipos: Habito, tarea pendiente, tarea diaria y recompensa.
   * Realizar búsqueda de tareas.
 * ## Tipos y niveles de pruebas
-Para este primer sprint se van a realizar pruebas de aceptación, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress y Puppeteer + Jest.
+Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress y Puppeteer + Jest.
