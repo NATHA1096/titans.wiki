@@ -1,6 +1,6 @@
 ## Diagrama de navegación 
 
-Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar o registrarse por la página web. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas.
+Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar o registrarse por la página web. Después de este diagrama se muestran imágenes y descripciones de la diferentes funcionalidades identificadas. En el siguiente [link](https://www.google.com) se puede ver con más detalle este diagrama(Es necesario estar conectado con una cuenta de google para poder abrirlo con draw.io).
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/diagrama_navegacion_habitica_web.png)
 
