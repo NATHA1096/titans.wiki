@@ -1,6 +1,6 @@
 ## Diagrama de navegación 
 
-Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar por la aplicación móvil. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas. El camino de inicio comienza por la personalización de la app:
+Para las pruebas exploratorias se identifican las diferentes funcionalidades, su comportamiento y el flujo de navegación de la aplicación. A través del siguiente diagrama se puede ver el flujo de navegación que tendría el usuario al ingresar por la aplicación móvil. Después de este diagrama se muestran imagenes y descripciones de la diferentes funcionalidades identificadas. El camino de inicio comienza por la personalización de la app, para ver el diagrama original ir al siguiente <a href="https://drive.google.com/file/d/1ztcZkUVy3H-U9-utOg1xeucK9on0kxR8/view?usp=sharing">link</a> y abrir con Draw.io diagrams:
 
 ![](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/Flujo-MyExpenses.jpg)
 
