@@ -27,7 +27,7 @@ Para la instalación se requiere 8.0M de espacio en memoria además de tener el 
 * Inventarios de los objetos obtenidos por medio de desafíos.
 * Gremios, en los cuales se puede discutir acerca de intereses similares y participar en desafíos grupales.
 ## Arquitectura
-La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools. La aplicación sigue la arquitectura de cliente-servidor, donde el servidor utiliza el framework Express.js corriendo en Node.js y el cliente en este caso esta hecho sobre android nativo, el cual hace uso tambien de API's de google y de facebook en los enlaces de las cuentas para inicio de sesión.
+La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools. La aplicación sigue la arquitectura de cliente-servidor, donde el servidor utiliza el framework Express.js corriendo en Node.js y el cliente es la aplicación nativa, el cual hace uso tambien de API's de google y de facebook en los enlaces de las cuentas para inicio de sesión.
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/habiticaAndroid.png)
 
