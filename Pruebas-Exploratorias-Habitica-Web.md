@@ -17,7 +17,7 @@ El camino de inicio siempre comienza por el login o el registro del usuario. Pos
 
 La aplicación permite realizar login con Facebook, Google o usuario de Habitica.
 * Registro:
-![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/login_registro.PNG)
+![alt text](https://github.com/NATHA1096/titans/blob/master/images/habitica/registro.PNG)
 
 Al igual que para el login se permite registar con alguna de las opciones mencionadas anteriormente. 
 
