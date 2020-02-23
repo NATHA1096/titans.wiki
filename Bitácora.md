@@ -47,6 +47,5 @@
 **[14/02/20]
 * Consolidación detalles finales para sustentación y entrega del primer Sprint.
 <br>
-<br>
 
 # Sprint 2
