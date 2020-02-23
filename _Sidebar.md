@@ -19,7 +19,7 @@
                     <li><a href="https://github.com/NATHA1096/titans/wiki/Pruebas-Exploratorias-Habitica-Movil">Habitica Móvil</a></li>
                   </ul>
                 </li>
-                <li><a href="">Estrategia de pruebas</a>
+                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1-Estrategia-de-pruebas">Estrategia de pruebas</a>
  <ul>
                     <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategia-pruebas-Habitica-Web">Habitica Web</a></li>
                     <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategia-pruebas-MyExpenses">MyExpenses</a></li>
