@@ -29,14 +29,21 @@
     </li>
 
 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-2">Sprint 2</a>
-        <ol>              
-                
+        <ol>                
+                <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-1---Pruebas-exploratorias">Pruebas exploratorias</a>
+                  <ul>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Pruebas-Exploratorias-Habitica-Web">Habitica Web</a></li>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Pruebas-exploratorias-MyExpenses">MyExpenses</a></li>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Pruebas-Exploratorias-Habitica-Movil">Habitica Móvil</a></li>
+                  </ul>
+                </li>
                 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-2-Estrategia-de-pruebas">Estrategia de pruebas</a>
  <ul>
-                    <li><a href="">Habitica Web</a></li>
-                    <li><a href="">MyExpenses</a></li>
-                    <li><a href="">Habitica Móvil</a></li>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategia-pruebas-Habitica-Web">Habitica Web</a></li>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategia-pruebas-MyExpenses">MyExpenses</a></li>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategia-pruebas-Habitica-Movil">Habitica Móvil</a></li>
                   </ul>
         </ol>    
-    </li>   
+    </li>
+
 </ol>
