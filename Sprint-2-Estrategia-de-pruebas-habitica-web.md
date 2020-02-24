@@ -36,7 +36,7 @@ Se realizaron pruebas E2E usando la herramienta Cypress para el flujo de las sig
 <li>Añadir intereses</li>
 </ul>
 
-![](https://gifs.com/gif/registro-avatar-intereses-habitica-gZVBNr.gif)
+![](https://j.gifs.com/gZVBNr.gif)
 
 
 ## Añadir tareas - Búsqueda de tareas. 
