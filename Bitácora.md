@@ -49,3 +49,13 @@
 <br>
 
 # Sprint 2
+**[20/02/20]**
+* Reunión para asignación de tareas, creación de primeros scripts y front de la solución.
+* Se define la creación de una base de datos acorde al modelo presentado en el sprint 1.
+
+**[22/02/20]**
+* Generación de scripts para habitica web, hasta el momento se esta trabajando en la parte web ya que de la parte movil no tenemos tantas herramientas hasta el dia de hoy.
+
+**[23/02/20]**
+* Actualización de la wiki.
+* creación de la base de datos del proyecto y repositorio para los scripts de pruebas.
