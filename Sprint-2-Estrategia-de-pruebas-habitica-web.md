@@ -1,0 +1,2 @@
+Prueba de visualizacion de tareas, añadir tareas (Habito, tarea pendiente, tarea diaria, recompensa) y busqueda de tareas.
+[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_prieto_uniandes_edu_co/EQedyp3lN1RLtDg0atvZpLQBeDx8xBhuL2F--gOWVhUhog?e=SxauEy)
