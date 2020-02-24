@@ -1,5 +1,7 @@
 **Nombre del grupo:** Titans
 
+Repo front: https://github.com/amespinosa11/titans-front
+
 **Integrantes:**
 
 * Nathalia Álvarez - na.alvarezc@uniandes.edu.co
