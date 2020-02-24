@@ -38,6 +38,8 @@ Se realizaron pruebas E2E usando la herramienta Cypress para el flujo de las sig
 
 ![](https://j.gifs.com/gZVBNr.gif)
 
+[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/na_alvarezc_uniandes_edu_co/EeIybuj6Gc9EuBEo6c7jV2sBRmNYq4FQex83WIIS66ONuA?e=Oo5Iix)
+
 
 ## Añadir tareas - Búsqueda de tareas. 
 
