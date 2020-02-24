@@ -23,7 +23,8 @@ Para probar el login se realizan los siguientes escenarios.
 4. Login con cuenta valida.
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/loginSuccess.png)
-<video src="https://github.com/NATHA1096/testing-scripts/blob/master/HabiticaWebTest/E2E-Cypress/cypress/videos/login-habitica-web.spec.js.mp4"></video>
+
+[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/na_alvarezc_uniandes_edu_co/Ef_slZW9hgdLu8_iyRKDpXYBrpwV-1paDKkG9x95lp4b0w?e=aDSc7v)
 
 A partir de estos escenarios fue posible identificar que primero aparece el mensaje de error en donde se indica que el usuario y la contraseña no son validos. Sin embargo al borrar el usuario y la contraseña e intentar volver a ingresar sigue apareciendo el primer mensaje de error y no se van borrando según el escenario. Estos mensajes solo desaparece si uno da click sobre estos o vuelve a recargar la página actual.
 
