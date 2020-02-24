@@ -24,8 +24,7 @@ Para probar el login se realizan los siguientes escenarios.
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/loginSuccess.png)
 
-[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/na_alvarezc_uniandes_edu_co/Ef_slZW9hgdLu8_iyRKDpXYBrpwV-1paDKkG9x95lp4b0w?e=aDSc7v)
-
+![](https://j.gifs.com/Gv7Po5.gif)
 
 A partir de estos escenarios fue posible identificar que primero aparece el mensaje de error en donde se indica que el usuario y la contraseña no son validos. Sin embargo al borrar el usuario y la contraseña e intentar volver a ingresar sigue apareciendo el primer mensaje de error y no se van borrando según el escenario. Estos mensajes solo desaparece si uno da click sobre estos o vuelve a recargar la página actual.
 
@@ -37,7 +36,7 @@ Se realizaron pruebas E2E usando la herramienta Cypress para el flujo de las sig
 <li>Añadir intereses</li>
 </ul>
 
-[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/na_alvarezc_uniandes_edu_co/EeIybuj6Gc9EuBEo6c7jV2sBRmNYq4FQex83WIIS66ONuA?e=0ghBHy)
+![](https://gifs.com/gif/registro-avatar-intereses-habitica-gZVBNr.gif)
 
 
 ## Añadir tareas - Búsqueda de tareas. 
