@@ -64,3 +64,17 @@
 **[23/02/20]**
 * Actualización de la wiki.
 * Creación de la base de datos del proyecto y repositorio para los scripts de pruebas.
+
+## Micro Sprint 2
+**[25/02/20]**
+* Reunión planeación actividades y asignación de estas.
+
+**[26/02/20]
+* Creación de scripts para pruebas random sobre aplicación web.
+* Creación proyecto cypress-worker y primeras pruebas.
+
+**[27/02/20]
+* Pasar estructura de base de datos en la instancia creada.
+
+**[28/02/20]
+* Actualizar wiki con pruebas Random sobre aplicaciones móviles.
