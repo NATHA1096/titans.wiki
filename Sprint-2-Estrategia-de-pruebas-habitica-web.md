@@ -25,9 +25,11 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 3. Registrarse con dos contraseñas que no coincidan.
 4. Registrarse satisfactoriamente, crear un avatar y añadir intereses.
 
-![gif-register](https://j.gifs.com/oV0Aqz.gif)
+![gif-register1](https://j.gifs.com/XL0YNl.gif)
+![gif-register2](https://j.gifs.com/71wDQG.gif)
 
-[Click aqui para ver directamente el video.](https://j.gifs.com/oV0Aqz.gif)
+[Click aqui para ver directamente el video 1.](https://j.gifs.com/XL0YNl.gif)
+[Click aqui para ver directamente el video 2.](https://j.gifs.com/71wDQG.gif)
 
 
 ## Añadir tareas - Búsqueda de tareas. 
