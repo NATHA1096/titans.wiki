@@ -23,14 +23,14 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 3. Registrarse con dos contraseñas que no coincidan.
 4. Registrarse satisfactoriamente, crear un avatar y añadir intereses.
 
-![](https://j.gifs.com/oV0Aqz.gif)
+![](https://gifs.com/gif/register-avatar-interest-habitica-oV0Aqz)
 
-[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/na_alvarezc_uniandes_edu_co/EeIybuj6Gc9EuBEo6c7jV2sBRmNYq4FQex83WIIS66ONuA?e=Oo5Iix)
+[Click aqui para ver directamente el video.](https://j.gifs.com/oV0Aqz.gif)
 
 
 ## Añadir tareas - Búsqueda de tareas. 
 
 Prueba de visualizacion de tareas, añadir tareas (Habito, tarea pendiente, tarea diaria, recompensa) y busqueda de tareas.
-[Click aqui para ver test.](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_prieto_uniandes_edu_co/EQedyp3lN1RLtDg0atvZpLQBeDx8xBhuL2F--gOWVhUhog?e=SxauEy)
+[Click aqui para ver directamente el video.](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_prieto_uniandes_edu_co/EQedyp3lN1RLtDg0atvZpLQBeDx8xBhuL2F--gOWVhUhog?e=SxauEy)
 
 ## COLOCAR REFERENCIAS A LOS SCRIPTS RANDOM
