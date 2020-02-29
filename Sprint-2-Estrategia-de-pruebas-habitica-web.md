@@ -25,7 +25,7 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 3. Registrarse con dos contraseñas que no coincidan.
 4. Registrarse satisfactoriamente, crear un avatar y añadir intereses.
 
-![](https://gifs.com/gif/register-avatar-interest-habitica-oV0Aqz)
+![gif-register](https://j.gifs.com/oV0Aqz.gif)
 
 [Click aqui para ver directamente el video.](https://j.gifs.com/oV0Aqz.gif)
 
