@@ -26,10 +26,14 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 4. Registrarse satisfactoriamente, crear un avatar y añadir intereses.
 
 ![gif-register1](https://j.gifs.com/XL0YNl.gif)
-![gif-register2](https://j.gifs.com/71wDQG.gif)
+<br>
+<br>
+<br>
+![gif-register2](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/register-habitica-web-2.gif)
 
-[Click aqui para ver directamente el video 1.](https://j.gifs.com/XL0YNl.gif)
-[Click aqui para ver directamente el video 2.](https://j.gifs.com/71wDQG.gif)
+[Click aqui para ver directamente el video parte 1.](https://j.gifs.com/XL0YNl.gif)
+<br>
+[Click aqui para ver directamente el video parte 2.](https://j.gifs.com/71wDQG.gif)
 
 
 ## Añadir tareas - Búsqueda de tareas. 
