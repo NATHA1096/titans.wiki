@@ -69,12 +69,18 @@
 **[25/02/20]**
 * Reunión planeación actividades y asignación de estas.
 
-**[26/02/20]
+**[26/02/20]**
 * Creación de scripts para pruebas random sobre aplicación web.
 * Creación proyecto cypress-worker y primeras pruebas.
 
-**[27/02/20]
+**[27/02/20]**
 * Pasar estructura de base de datos en la instancia creada.
 
-**[28/02/20]
+**[28/02/20]**
 * Actualizar wiki con pruebas Random sobre aplicaciones móviles.
+
+**[29/02/20]**
+* Actualizar wiki con información necesaria para sustentación.
+* Asignación tareas faltantes para realizar vídeo.
+* Primeras pruebas worker-random-movil.
+* Reunión con tutor para revisar estado de la entrega.
