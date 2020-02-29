@@ -17,7 +17,7 @@ Para probar el login se realizan los siguientes escenarios.
 
 A partir de estos escenarios fue posible identificar que primero aparece el mensaje de error en donde se indica que el usuario y la contraseña no son validos. Sin embargo al borrar el usuario y la contraseña e intentar volver a ingresar sigue apareciendo el primer mensaje de error y no se van borrando según el escenario. Estos mensajes solo desaparece si uno da click sobre estos o vuelve a recargar la página actual.
 
-## Registro
+## Registro - Crear avatar - Añadir intereses
 Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguientes escenarios:
 
 1. Registrarse con un usuario ya existente.
@@ -26,7 +26,6 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 4. Registrarse satisfactoriamente, crear un avatar y añadir intereses.
 
 ![gif-register1](https://j.gifs.com/XL0YNl.gif)
-<br>
 <br>
 <br>
 ![gif-register2](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/register-habitica-web-2.gif)
