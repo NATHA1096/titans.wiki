@@ -10,3 +10,4 @@ En esta sección encontrará la documentación realizada a lo largo del Sprint 2
 * Front : https://github.com/amespinosa11/titans-front
 * Cypress-worker: https://github.com/amespinosa11/cypress-worker
 * Scripts: https://github.com/NATHA1096/testing-scripts
+* Random-worker-móvil: https://github.com/amespinosa11/random-worker-movil
