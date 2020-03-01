@@ -34,6 +34,7 @@
  <ul>
                     <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-2-Estrategia-de-pruebas-habitica-web">Habitica web</a></li>
                    <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategias-de-pruebas-MyExpenses-Sprint-2">My Expenses</a></li>
+<li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-2-Estrategia-de-pruebas-habitica-movil">Habitica Móvil</a></li>
                   </ul>
         </ol>    
     </li>
