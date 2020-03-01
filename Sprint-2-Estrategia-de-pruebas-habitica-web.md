@@ -38,6 +38,7 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 ## Añadir tareas - Búsqueda de tareas. 
 
 Prueba de visualizacion de tareas, añadir tareas (Habito, tarea pendiente, tarea diaria, recompensa) y busqueda de tareas.
-[Click aqui para ver directamente el video.](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_prieto_uniandes_edu_co/EQedyp3lN1RLtDg0atvZpLQBeDx8xBhuL2F--gOWVhUhog?e=SxauEy)
+[Click aqui para ver directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/add-tasks.gif)
 
+![gif-addTasks](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/habitica-tasks.gif)
 ## COLOCAR REFERENCIAS A LOS SCRIPTS RANDOM
