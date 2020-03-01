@@ -36,12 +36,28 @@ Se realizaron pruebas E2E usando la herramienta Cypress para probar los siguient
 
 
 ## Añadir tareas - Búsqueda de tareas. 
+Para probar las características de añadir y buscar tareas se realizan los siguientes escenarios.
 
-Prueba de visualizacion de tareas, añadir tareas (Habito, tarea pendiente, tarea diaria, recompensa) y busqueda de tareas.
+1. Ingresar tareas directamente en el espacio del texto utilizando la tecla enter.
+2. Intentar ingresar caracteres especiales o tareas repetidas por cualquier tipo de actividad.
+3. Filtrar por el nombre de la tarea o actividad y editar cada tarea cambiando sus características.
+4. Encontrar advertencias o controles al momento de filtrar y editar tareas con datos erróneos o sin sentido.
+
+Prueba de visualización de tareas, añadir tareas (Habito, tarea pendiente, tarea diaria, recompensa) y búsqueda de tareas.
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/habitica-tasks.mp4)
 
 ![gif-addTasks](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/add-tasks.gif)
+
+La aplicación es demasiado permisiva al momento de crear o editar tareas, inclusive permite que tareas se creen n veces sin restricciones, de hecho permite crear tareas sin limite de caracteres, lo que hace que se abran puertas de mal funcionamiento en algún momento para cualquier proceso.
+
 ## Test random
+Para realizar un monkey test se han contemplado los siguientes posibles escenarios.
+
+1. Se contemplan 3 posibles eventos ( click en enlace, ingresar texto o click sobre un boton ).
+2. Se diseño para ejecutar 10 diferentes test entre los eventos anteriormente mencionados.
+
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habitica/habitica-random.mp4)
 
 ![gif-randomtest](https://github.com/NATHA1096/titans/blob/master/images/habitica/randomTesting-habitica.gif)
+
+El test entra en conflicto en muchos aspectos porque hace click sobre enlaces que nos sacan del flujo y nos lleva a paginas externas, por eso para búsqueda de posibles errores es mejor crear un test mas a la medida del funcionamiento de la pagina,estudiar los elementos que componen el front en su mayoría y trabajar de manera exclusiva sobre esos elementos.
