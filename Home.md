@@ -1,6 +1,7 @@
 **Nombre del grupo:** Titans
 
 Repo front: https://github.com/amespinosa11/titans-front
+
 Front: https://amespinosa11.github.io/titans-front/#/dashboard
 
 **Integrantes:**
