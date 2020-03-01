@@ -31,4 +31,8 @@ Las funcionalidades que se identificaron fueron:
 ## Tipos y niveles de pruebas.
 Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin. Para las pruebas iniciales de nivel aceptación, se uso android MotoE4 PLUS, memoria de 16GB y 4GB de ram. Los tipos de pruebas que estimamos son E2E por medio de Espresso, ya que es una herramienta ampliamente usada para Android, también queremos incursionar en pruebas de caja negra por unidad para validar componentes de la aplicación.
 
+![gif-randomhabitica-movil](https://j.gifs.com/Gv7Po5.gif)
+
+[Click aqui para ver directamente el video.](https://j.gifs.com/Gv7Po5.gif)
+
 
