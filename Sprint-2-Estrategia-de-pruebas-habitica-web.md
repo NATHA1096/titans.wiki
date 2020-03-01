@@ -50,7 +50,7 @@ Prueba de visualización de tareas, añadir tareas (Habito, tarea pendiente, tar
 
 La aplicación es demasiado permisiva al momento de crear o editar tareas, inclusive permite que tareas se creen n veces sin restricciones, de hecho permite crear tareas sin limite de caracteres, lo que hace que se abran puertas de mal funcionamiento en algún momento para cualquier proceso.
 
-## Test random
+## Prueba aleatoria
 Para realizar un monkey test se han contemplado los siguientes posibles escenarios.
 
 1. Se contemplan 3 posibles eventos ( click en enlace, ingresar texto o click sobre un boton ).
@@ -60,4 +60,4 @@ Para realizar un monkey test se han contemplado los siguientes posibles escenari
 
 ![gif-randomtest](https://github.com/NATHA1096/titans/blob/master/images/habitica/randomTesting-habitica.gif)
 
-El test entra en conflicto en muchos aspectos porque hace click sobre enlaces que nos sacan del flujo y nos lleva a paginas externas, por eso para búsqueda de posibles errores es mejor crear un test mas a la medida del funcionamiento de la pagina,estudiar los elementos que componen el front en su mayoría y trabajar de manera exclusiva sobre esos elementos.
+El test entra en conflicto en muchos aspectos porque hace click sobre enlaces que nos sacan del flujo y nos lleva a paginas externas, por eso para búsqueda de posibles errores es mejor crear un test mas a la medida del funcionamiento de la pagina, estudiar los elementos que componen el front en su mayoría y trabajar de manera exclusiva sobre esos elementos.
