@@ -41,7 +41,7 @@ Prueba de visualizacion de tareas, añadir tareas (Habito, tarea pendiente, tare
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/habitica-tasks.mp4)
 
 ![gif-addTasks](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/add-tasks.gif)
-## Test randomda de tareas.
+## Test random
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habitica/habitica-random.mp4)
 
 ![gif-randomtest](https://github.com/NATHA1096/titans/blob/master/images/habitica/randomTesting-habitica.gif)
