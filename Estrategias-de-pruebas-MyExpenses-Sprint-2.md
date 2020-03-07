@@ -32,9 +32,9 @@ A continuación se listan los recursos destinados:
 * Tiempo: 12 horas total equipo pruebas por semana (4 horas por cada ingeniero).
 ## Objetivos del proceso de pruebas
 * Conocer la aplicación de una manera mas completa realizando pruebas E2E.
-* Llevar a cabo pruebas monkey.
+* Ejecutar pruebas monkey.
 ## Funcionalidades a probar
-* Pruebas monkey
+* Pruebas aleatorias.
 ## Tipos y niveles de pruebas
 Se desean ejecutar pruebas a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin.
 
