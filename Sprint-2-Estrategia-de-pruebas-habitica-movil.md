@@ -14,12 +14,12 @@ Las maquinas disponibles para las pruebas son:
 | Asus Intel Core i7, RAM 8GB, 64 bit, Windows |
 
 ## Objetivos del proceso de pruebas
-* Conocer la aplicación de una manera mas completa.
+* Conocer la aplicación de una manera mas completa realizando pruebas E2E.
 * Llevar a cabo pruebas monkey.
 
 ## Funcionalidades a probar
 Las funcionalidades que se identificaron fueron:
-* Pruebas aleatorias
+* Pruebas monkey
 
 ## Tipos y niveles de pruebas.
 Se desean ejecutar pruebas a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin.
