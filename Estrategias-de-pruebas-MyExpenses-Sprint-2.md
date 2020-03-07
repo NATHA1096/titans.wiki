@@ -1,6 +1,6 @@
 # Estrategías de pruebas
 
-* ## Descripción
+## Descripción
 MyExpenses es una aplicación móvil que permite gestionar las finanzas de sus usuarios. Esta permite generar diferentes cuentas y presupuestos según la necesidades. 
 
 Es totalmente nativa en Android escrita en Java y usando como base el Android SDK con su respectivas librerías que son open source.
@@ -9,7 +9,7 @@ Tamaño: 10M
 Version actual: 3.0.7.1
 Requiere Android: 4.1 y versiones posteriores
 
-* ## Contexto de ejecución
+## Contexto de ejecución
 A continuación se listan los recursos destinados:
 <table>
 <tbody>
