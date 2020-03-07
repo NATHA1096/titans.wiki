@@ -1,4 +1,4 @@
-# Estrategías de pruebas My Expenses
+# Estrategías de pruebas
 
 * ## Descripción
 MyExpenses es una aplicación móvil que permite gestionar las finanzas de sus usuarios. Esta permite generar diferentes cuentas y presupuestos según la necesidades. 
@@ -31,10 +31,13 @@ A continuación se listan los recursos destinados:
 * Recurso Humano: 3 ingenieros de pruebas.
 * Tiempo: 12 horas total equipo pruebas por semana (4 horas por cada ingeniero).
 * ## Objetivos del proceso de pruebas
-* Realizar pruebas aleatorias por medio de la herramienta que hemos conocido hasta el momento de este sprint.
+* Conocer la aplicación de una manera mas completa realizando pruebas E2E.
+* Llevar a cabo pruebas monkey.
 * ## Funcionalidades a probar
-* Pruebas aleatorias
+* Pruebas monkey
 * ## Tipos y niveles de pruebas
-Se desean realizar pruebas de sistema, se inició con pruebas exploratorias, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin. Para las pruebas exploratorias, se uso android MotoE4 PLUS, memoria de 16GB y 4GB de ram. En principio se realizan pruebas monkey sobre MyExpenses utilizando ADB Tools de Android. A continuación se muestran imágenes con la ejecución de la pruebas.
+Se desean ejecutar pruebas a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin.
+
+Para este sprint hemos aprendido a utilizar el monkey de android para realizar un par de pruebas, aunque no se evidencian inconsistencias si es necesario ajustar mas las pruebas para que sean mas acertadas acorde a lo que se desea dentro de la aplicación.
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/myExpenses/myexpensesADB.gif)
