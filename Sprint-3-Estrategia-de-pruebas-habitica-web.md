@@ -44,15 +44,15 @@ Base de Datos: Mongo DB
   * añadir intereses
   * visualizar tarea
   * añadir habito
-  * editar habito
   * eliminar habito
+  * cumplir habito
   * añadir tarea pendiente
-  * editar tarea pendiente
   * eliminar tarea pendiente
   * añadir tarea diaria
+  * cumplir tarea diaria
   * añadir recompensa
-  * editar recompensa
   * elimnar recompensa
+  * cumplir recompensa
   * realizar busqueda de tareas
 
 * ## Tipos y niveles de pruebas
