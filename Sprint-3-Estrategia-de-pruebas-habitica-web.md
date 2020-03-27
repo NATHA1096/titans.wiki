@@ -43,17 +43,17 @@ Base de Datos: Mongo DB
   * crear avatar
   * añadir intereses
   * visualizar tarea
-  * añadir habito
-  * eliminar habito
-  * cumplir habito
-  * añadir tarea pendiente
-  * eliminar tarea pendiente
-  * añadir tarea diaria
-  * cumplir tarea diaria
-  * añadir recompensa
-  * elimnar recompensa
-  * cumplir recompensa
+  * Habitos
+  * Tareas pendientes
+  * Tarea diarias
+  * Recompensas
   * realizar busqueda de tareas
+  * crear equipo
+  * invitar amigos a un equipo
+  * editar equipo
+  * invitar a una mision
+  * visualizar miembros del equipo
+  * enviar mensajes a miembros del equipo
 
 * ## Tipos y niveles de pruebas
 se definio realizar pruebas a nivel sistema de tipo E2E y BDT sobre 15 funcionalidades de la aplicación web utilizando las herramientas Cypress y Cucumber respectivamente. Esto se realiza con el objetivo de detectar defectos en la aplicación. 
