@@ -33,18 +33,33 @@ Base de Datos: Mongo DB
 
 * ## Objetivos del proceso de pruebas
 
-  * Conocer la aplicación de una manera mas completa realizando pruebas E2E.
-  * Llevar a cabo pruebas monkey.
+  * Detectar defectos de la aplicación a través de la realización de pruebas E2E.
+  * Detectar defectos de la aplicación a través de la realización de pruebas BDT.
+  * Ejecutar VRT usando la herramienta ResembleJS para comparar los screenshots de las pruebas obtenidas anteriormente.
 
 * ## Funcionalidades a probar
-  * Registro.
-  * Crear avatar
-  * Añadir intereses
-  * Login
-  * Añadir tarea. Se tienen cuatro tipos: Habito, tarea pendiente, tarea diaria y recompensa.
-  * Realizar búsqueda de tareas.
+  * login.
+  * registro
+  * crear avatar
+  * añadir intereses
+  * visualizar tarea
+  * añadir habito
+  * editar habito
+  * eliminar habito
+  * añadir tarea pendiente
+  * editar tarea pendiente
+  * eliminar tarea pendiente
+  * añadir tarea diaria
+  * añadir recompensa
+  * editar recompensa
+  * elimnar recompensa
+  * realizar busqueda de tareas
 
 * ## Tipos y niveles de pruebas
-se definio realizar pruebas E2E sobre 5 funcionalidades de la aplicación web utilizando Cypress. Esto se realiza con el objetivo de que estos Scripts sirvan de guia y ejemplo para utilizarlos en la aplicación final que se va a realizar a medida que transcurre el tiempo de trabajo. 
+se definio realizar pruebas a nivel sistema de tipo E2E y BDT sobre 15 funcionalidades de la aplicación web utilizando las herramientas Cypress y Cucumber respectivamente. Esto se realiza con el objetivo de detectar defectos en la aplicación. 
 
 A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts .
+
+* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-E2E">E2E</a>
+* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-BDT">BDT</a>
+* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-VRT">VRT</a>
