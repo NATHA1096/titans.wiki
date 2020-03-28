@@ -21,6 +21,7 @@ A continuación se muestra el detalle de los escenarios exitosos y fallidos que 
 [Click aqui para ver directamente el video.](https://j.gifs.com/Gv7Po5.gif)
 
 [Click aqui para ver los screenshots de Chrome](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/login-Chrome)
+
 [Click aqui para ver los screenshots de Firefox](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/login-Firefox)
 
 ## Registro - Crear avatar - Añadir intereses
@@ -40,6 +41,7 @@ A continuación se muestra el detalle de los escenarios exitosos y fallidos que 
 [Click aqui para ver directamente el video parte 2.](https://j.gifs.com/71wDQG.gif)
 
 [Click aqui para ver los screenshots de Chrome](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/register_avatar_interest_Chrome)
+
 [Click aqui para ver los screenshots de Firefox](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/register_avatar_interest_Firefox)
 
 ## Añadir tareas - Búsqueda de tareas
@@ -56,4 +58,5 @@ Prueba de visualización de tareas, añadir tareas (Habito, tarea pendiente, tar
 [Click aqui para ver directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/add-tasks.gif)
 
 [Click aqui para ver los screenshots de Chrome](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_Chrome)
+
 [Click aqui para ver los screenshots de Firefox](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_Firefox)
