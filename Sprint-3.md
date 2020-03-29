@@ -8,8 +8,9 @@ En esta sección encontrará la documentación realizada a lo largo del Sprint 3
 
 ## Repositorios
 * Front : https://github.com/amespinosa11/titans-front
-* Cypress-worker: https://github.com/amespinosa11/cypress-worker
-* Scripts: https://github.com/NATHA1096/testing-scripts
-* Random-worker-móvil: https://github.com/amespinosa11/random-worker-movil
-* Front desplegado: https://amespinosa11.github.io/titans-front/#/dashboard
 * Back: https://github.com/amespinosa11/titans-back
+* Front desplegado: https://amespinosa11.github.io/titans-front/#/dashboard
+* Scripts: https://github.com/NATHA1096/testing-scripts
+* Cypress-worker: https://github.com/amespinosa11/cypress-worker
+* Random-worker-móvil: https://github.com/amespinosa11/random-worker-movil
+
