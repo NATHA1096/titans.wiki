@@ -1,4 +1,4 @@
-Se definio realizar pruebas E2E sobre las siguientes funcionalidades utilizando Cypress y dos navegadores diferentes (Chrome y Firefox) para poder utilizar luego VRT con estas evidencias:
+Se definio realizar pruebas E2E sobre las siguientes funcionalidades utilizando Cypress y dos navegadores diferentes (Chrome y Firefox) para poder utilizar luego VRT con estas evidencias, tambien se utilizará VRT para hacer comparaciones contra ejecuciones pasadas de las pruebas:
 
   * login.
   * registro
