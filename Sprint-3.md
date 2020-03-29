@@ -12,3 +12,4 @@ En esta sección encontrará la documentación realizada a lo largo del Sprint 3
 * Scripts: https://github.com/NATHA1096/testing-scripts
 * Random-worker-móvil: https://github.com/amespinosa11/random-worker-movil
 * Front desplegado: https://amespinosa11.github.io/titans-front/#/dashboard
+* Back: https://github.com/amespinosa11/titans-back
