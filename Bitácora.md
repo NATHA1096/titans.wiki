@@ -44,7 +44,7 @@
 * Ajustes en diagramas de navegación. 
 * Primera sesión para compartir ideas sobre la implementación de la aplicación de pruebas y futuros pasos. 
 
-**[14/02/20]
+**[14/02/20]** 
 * Consolidación detalles finales para sustentación y entrega del primer Sprint.
 <br>
 
@@ -84,3 +84,35 @@
 * Asignación tareas faltantes para realizar vídeo.
 * Primeras pruebas worker-random-movil.
 * Reunión con tutor para revisar estado de la entrega.
+
+
+# Sprint 3
+## Micro Sprint 1
+**[24/03/20]**
+* Reunión para asignación de tareas, definición de estrategia de pruebas.
+* Se cambia modelo de datos.
+* Creacion prototipos de front.
+
+**[25/03/20]**
+* Actualización de la base de datos.
+* Se empieza con la implementación del front.
+* Se crea repositorio para el Back. se comienza implementación de servicios GET y POST para conectar con el Front.
+
+**[26/03/20]**
+* Se continua con la implementación del Front.
+* Se continua con la implementación del Back.
+
+**[27/03/20]**
+* Se corren pruebas E2E sobre la aplicación web usando diferentes navegadores(Chrome y Firefox).
+* Se hace comparación de screenshots usando VRT.
+
+**[28/03/20]**
+* Reunión con el profesor y tutor. Aclaración de dudas y muestra de avances.
+* Se termina implementación del Front.
+* Se termina implementación del Back.
+* Se avanza implementación de la creación de colas.
+
+**[29/03/20]**
+* Se corren nuevamente pruebas E2E, se detectan defectos usando VRT.
+* Se avanza en la integración del Front con el Back.
+* Se realiza video de avances de este Sprint 3
