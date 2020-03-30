@@ -4,8 +4,9 @@ Se definio realizar pruebas E2E sobre las siguientes funcionalidades utilizando 
   * registro
   * crear avatar
   * añadir intereses
-  * añadir tarea
-  * realizar busqueda de tareas
+  * añadir tarea (Hábito, Tarea diaria, Tarea por hacer, Recompensa)
+  * realizar busqueda de tareas (Hábito, Tarea diaria, Tarea por hacer, Recompensa)
+  * Eliminar tarea (Hábito, Tarea diaria, Tarea por hacer, Recompensa)
 
 A continuación se muestra el detalle de los escenarios exitosos y fallidos que se ejecutaron para cada una de las funcionalidades mencionadas anteriormente:
 
@@ -44,12 +45,13 @@ A continuación se muestra el detalle de los escenarios exitosos y fallidos que 
 
 [Click aqui para ver los screenshots de Firefox](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/register_avatar_interest_Firefox)
 
-## Añadir tareas - Búsqueda de tareas
+## Añadir tareas (Hábito, Tarea diaria, Tarea por hacer, Recompensa) - Búsqueda de tareas - Eliminar tareas
 
 1. Ingresar tareas directamente en el espacio del texto utilizando la tecla enter.
 2. Intentar ingresar caracteres especiales o tareas repetidas por cualquier tipo de actividad.
 3. Filtrar por el nombre de la tarea o actividad y editar cada tarea cambiando sus características.
 4. Encontrar advertencias o controles al momento de filtrar y editar tareas con datos erróneos o sin sentido.
+5. Eliminar tareas creadas (Hábito, Tarea diaria, Tarea por hacer, Recompensa)
 
 Prueba de visualización de tareas, añadir tareas (Habito, tarea pendiente, tarea diaria, recompensa) y búsqueda de tareas.
 
