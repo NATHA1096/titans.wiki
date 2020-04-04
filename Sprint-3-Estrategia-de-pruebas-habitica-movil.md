@@ -15,11 +15,8 @@ Las maquinas disponibles para las pruebas son:
 
 * ## Objetivos del proceso de pruebas
 
-  * Detectar defectos de la aplicación a través de la realización de pruebas E2E.
   * Detectar defectos de la aplicación a través de la realización de pruebas BDT.
-  * Ejecutar VRT usando la herramienta ResembleJS para comparar los screenshots de las pruebas obtenidas 
-anteriormente.
-  * Ejecutar pruebas monkey con generación de datos.
+  * Ejecutar pruebas utilizando una matriz de dispositivos.
 
 * ## Funcionalidades a probar
   * Login
@@ -40,15 +37,14 @@ anteriormente.
   * Enviar mensajes a miembros del equipo
 
 * ## Tipos y niveles de pruebas
-se definio realizar pruebas a nivel sistema de tipo E2E y BDT sobre 15 funcionalidades de la aplicación web utilizando las herramientas Cypress y Cucumber respectivamente. Esto se realiza con el objetivo de detectar defectos en la aplicación. 
-
-A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts . Con respecto a la generación de datos, se adopto el evento que escribe texto en el monkey para consumir un API de mockaroo y que ingrese el texto generado, en estas pruebas no hubo hallazgos tal cual ha sucedido en los anteriores sprints.
-
-* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-E2E">E2E</a>
-* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-BDT">BDT</a>
-* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-VRT">VRT</a>
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando las herramienta calabash. Esto se realiza con el objetivo de detectar defectos en la aplicación. 
 
 https://titans.mantishub.io/login_page.php
+
+A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts. 
+
+* <a href="https://github.com/NATHA1096/testing-scripts/tree/master/HabiticaMovil/Calabash">BDT</a>
+
 
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.mp4)
 
