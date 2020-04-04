@@ -121,7 +121,7 @@ Ahora vamos a hacer comparaciones con ejecuciones 1 y 2 de las pruebas, y asi po
 
 ## VRT - V2 vs V3 - Nuevos defectos encontrados
 
-Ahora vamos a hacer comparaciones con ejecuciones 2 y 3 de las pruebas, y asi poder detectar defectos:
+Ahora vamos a hacer comparaciones con ejecuciones 2 y 3 de las pruebas, y asi poder detectar nuevos defectos:
 
 ### 1. Login
 
@@ -166,12 +166,23 @@ Ahora vamos a hacer comparaciones con ejecuciones 2 y 3 de las pruebas, y asi po
 <br>
 <br>
 
-### 3. Añadir tareas (Hábito, Tarea diaria, Tarea por hacer, Recompensa) - Búsqueda de tareas - Eliminar tareas
+## VRT - V3 vs V4 - Nuevos defectos encontrados
 
-* Se evidencian los mismos defectos que los anteriores.
+Ahora vamos a hacer comparaciones con ejecuciones 3 y 4 de las pruebas, y asi poder detectar nuevos defectos:
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2">Ejecución 2</a>
+### 1. Login
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_3">Ejecución 3</a>
+* Para la 4 ejecución corrigieron el defecto del cono de helado que estaba apareciendo al lado del avatar.
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v2-v3)">VRT</a>
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginSuccess.png">Ejecución 3</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-4/loginSuccess.png">Ejecución 4</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v3-v4)/loginSuccess.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginSuccess.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-4/loginSuccess.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v3-v4)/loginSuccess.png" width="30%" />
+
+<br>
+<br>
