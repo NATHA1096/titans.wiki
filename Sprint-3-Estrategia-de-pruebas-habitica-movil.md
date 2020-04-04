@@ -13,17 +13,40 @@ Las maquinas disponibles para las pruebas son:
 | Asus Intel Core i5, RAM 8GB, 64 bit, Windows |
 | Asus Intel Core i7, RAM 8GB, 64 bit, Windows |
 
-## Objetivos del proceso de pruebas
-* Conocer la aplicación de una manera mas completa realizando pruebas E2E.
-* Ejecutar pruebas monkey.
+* ## Objetivos del proceso de pruebas
 
-## Funcionalidades a probar
-* Pruebas aleatorias
+  * Detectar defectos de la aplicación a través de la realización de pruebas E2E.
+  * Detectar defectos de la aplicación a través de la realización de pruebas BDT.
+  * Ejecutar VRT usando la herramienta ResembleJS para comparar los screenshots de las pruebas obtenidas 
+anteriormente.
+  * Ejecutar pruebas monkey con generación de datos.
 
-## Tipos y niveles de pruebas.
-Se desean ejecutar pruebas a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin.
+* ## Funcionalidades a probar
+  * Login
+  * Registro
+  * Editar avatar
+  * Cambio de lenguaje de la aplicación
+  * Visualizar tarea
+  * Habitos
+  * Tareas pendientes
+  * Tarea diarias
+  * Recompensas
+  * Realizar busqueda de tareas
+  * Crear equipo
+  * Invitar amigos a un equipo
+  * eEditar equipo
+  * Invitar a una mision
+  * Visualizar miembros del equipo
+  * Enviar mensajes a miembros del equipo
 
-Para este sprint hemos aprendido a utilizar el monkey de android para realizar un par de pruebas, aunque no se evidencian inconsistencias si es necesario ajustar mas las pruebas para que sean mas acertadas acorde a lo que se desea dentro de la aplicación. Para lo anterior hemos encontrado información acerca del -s (seed) el cual es el valor de origen para el generador de números pseudoaleatorios, lo que indica que si se vuelve a ejecutar el Monkey con el mismo valor inicial, generará la misma secuencia de eventos.
+* ## Tipos y niveles de pruebas
+se definio realizar pruebas a nivel sistema de tipo E2E y BDT sobre 15 funcionalidades de la aplicación web utilizando las herramientas Cypress y Cucumber respectivamente. Esto se realiza con el objetivo de detectar defectos en la aplicación. 
+
+A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts . Con respecto a la generación de datos, se adopto el evento que escribe texto en el monkey para consumir un API de mockaroo y que ingrese el texto generado, en estas pruebas no hubo hallazgos tal cual ha sucedido en los anteriores sprints.
+
+* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-E2E">E2E</a>
+* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-BDT">BDT</a>
+* <a href="https://github.com/NATHA1096/titans/wiki/Habitica-Web-VRT">VRT</a>
 
 https://titans.mantishub.io/login_page.php
 
