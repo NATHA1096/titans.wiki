@@ -45,7 +45,7 @@
                 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-3-Estrategia-de-pruebas">Estrategia de pruebas</a>
  <ul>
                     <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-3-Estrategia-de-pruebas-habitica-web">Habitica web</a></li>
-                   <li><a href="">Habitica Móvil</a></li>
+                   <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-3-Estrategia-de-pruebas-habitica-movil">Habitica Móvil</a></li>
                   </ul>
         </ol>    
     </li>
