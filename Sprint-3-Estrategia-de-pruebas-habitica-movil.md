@@ -16,9 +16,9 @@ Las maquinas disponibles para las pruebas son:
 
 | Matriz de dispositivos |
 |----|
-| Dell Intel Core i7, RAM 16GB, 64 bit, Windows |
-| Asus Intel Core i5, RAM 8GB, 64 bit, Windows |
-| Asus Intel Core i7, RAM 8GB, 64 bit, Windows |
+| Google Nexus 6, Android 8.0 API 26, 64 bit, 1440*2560 |
+| Motorola Moto X, Android 4.4 API 19, 720*1280 |
+| Samsung A10, Android 9.0 API 28, 720*1520 |
 
 
 ## Objetivos del proceso de pruebas
@@ -39,7 +39,7 @@ Las maquinas disponibles para las pruebas son:
   * Realizar busqueda de tareas
   * Crear equipo
   * Invitar amigos a un equipo
-  * eEditar equipo
+  * Editar equipo
   * Invitar a una mision
   * Visualizar miembros del equipo
   * Enviar mensajes a miembros del equipo
