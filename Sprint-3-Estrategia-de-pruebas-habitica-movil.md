@@ -15,7 +15,7 @@ Las maquinas disponibles para las pruebas son:
 
 * ## Objetivos del proceso de pruebas
 
-  * Detectar defectos de la aplicación a través de la realización de pruebas BDT.
+  * Detectar defectos de la aplicación a través de pruebas BDT.
   * Ejecutar pruebas utilizando una matriz de dispositivos.
 
 * ## Funcionalidades a probar
