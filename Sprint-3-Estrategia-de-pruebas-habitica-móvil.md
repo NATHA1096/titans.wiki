@@ -13,12 +13,20 @@ Las PC disponibles para las pruebas son:
 | Asus Intel Core i5, RAM 8GB, 64 bit, Windows |
 | Asus Intel Core i7, RAM 8GB, 64 bit, Windows |
 
+| Simuladores Android (Matriz de pruebas) |
+|----|
+| Google Nexus 6, Android 8 API 26, 1440*2560 |
+| Motorola Moto X, Android 4.4 API 19, 720*1280 |
+| Samsung A10, Android 9 API-28, 64 bit, 720*1520 |
+
+Hemos aprovechado el uso de la herramienta Genymotion para utilizar diferentes versiones de OS y diferentes tamaños de pantallas para observar el funcionamiento de la aplicación.
+
 ## Objetivos del proceso de pruebas
 * Ejecutar pruebas pruebas E2E en la aplicación para encontrar errores los cuales serán reportados en la plataforma mantis.
 * Detectar defectos de la aplicación a través de la realización de pruebas BDT.
 
 ## Funcionalidades a probar
-* Login.
+* Login
 * Registro
 * Editar avatar
 * Visualizar tarea
@@ -26,7 +34,7 @@ Las PC disponibles para las pruebas son:
 * Tareas pendientes
 * Tarea diarias
 * Recompensas
-* Realizar busqueda de tareas
+* Realizar búsqueda de tareas
 * Crear equipo
 * Invitar amigos a un equipo
 * Editar equipo
@@ -43,7 +51,9 @@ A continuación se muestran las resultados de las pruebas realizadas. El reposit
 
 HabiticaApp
 
-Para este sprint hemos aprendido a utilizar el monkey de android para realizar un par de pruebas, aunque no se evidencian inconsistencias si es necesario ajustar mas las pruebas para que sean mas acertadas acorde a lo que se desea dentro de la aplicación. Para lo anterior hemos encontrado información acerca del -s (seed) el cual es el valor de origen para el generador de números pseudoaleatorios, lo que indica que si se vuelve a ejecutar el Monkey con el mismo valor inicial, generará la misma secuencia de eventos.
+Hemos encontrado 6 defectos los cuales están reportados y relacionados en este enlace: https://titans.mantishub.io/login_page.php, allí se relaciona el error con sus respectivos archivos relacionados y el procedimiento que se siguió para poder reproducirlo.
+
+Para este sprint nos hemos adentrado mas en la herramienta Calabash, por medio de la cual hemos realizado pruebas de tipo BDT que nos conducen a ahondar en temas mas específicos de la aplicación y diseñar scripts mas acertados teniendo en cuenta no solo el comportamiento de la aplicación en un solo contexto sino en diferentes entornos (diferentes OS y diferentes tamaños de pantallas). Los resultados has sido satisfactorios puesto que ha sido posible identificar comportamientos erróneos en varios procesos para la versión 2.0.3 (2189)
 
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/monkeytest-habiticaMovil.mp4)
 
