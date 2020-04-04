@@ -1,6 +1,6 @@
 Se definio realizar pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar los screenshots tomados en las pruebas E2E para ambos navegadores (Chrome y Firefox) y ver visualmente las comparaciones entre ambos.
 
-## Resultados obtenidos
+## VRT - Chrome vs Firefox - Resultados obtenidos
 
 ### 1. Login
 
@@ -34,9 +34,9 @@ Se definio realizar pruebas de tipo VRT usando la herramienta ResembleJS para  a
 Para este caso pudimos notar que las dimensiones de la imágenes del navegador de Chrome son diferentes a las de Firefox, por tanto podemos evidenciar que en las imágenes resultado de las comparaciones se ven corridos todos los elementos que componen cada página.
 
 
-## VRT - Ejecuciones pasadas - Defectos encontrados
+## VRT - V1 vs V2 - Defectos encontrados
 
-Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi poder detectar algún defecto:
+Ahora vamos a hacer comparaciones con ejecuciones 1 y 2 de las pruebas, y asi poder detectar algunos defectos:
 
 ### 1. Login
 
@@ -115,3 +115,63 @@ Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi 
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_Chrome/modalDesayunar%207AM.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/modalDesayunar%207AM.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/modalDesayunar%207AM.png" width="30%" />
+
+<br>
+<br>
+
+## VRT - V2 vs V3 - Nuevos defectos encontrados
+
+Ahora vamos a hacer comparaciones con ejecuciones 2 y 3 de las pruebas, y asi poder detectar defectos:
+
+### 1. Login
+
+* Se evidencia cambio en el color del boton Login en la pantalla para iniciar sesión
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginUsernameMissing.png">Ejecución 2</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginUsernameMissing.png">Ejecución 3</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v2-v3)/loginUsernameMissing.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginUsernameMissing.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginUsernameMissing.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v2-v3)/loginUsernameMissing.png" width="30%" />
+
+<br>
+<br>
+
+* En la ejecución 3 aparece un cono de helado junto al avatar al iniciar sesión, y tambien se evidencian cambios en el avatar.
+
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginSuccess.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginSuccess.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v2-v3)/loginSuccess.png" width="30%" />
+
+<br>
+<br>
+
+### 2. Registro - Crear avatar - Añadir intereses
+
+* Se ve nuevamente evidencia de que parece haber un cambio en el avatar en la ejecución 3, pero no se han hecho cambios sobre este
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_2/checks.png">Ejecución 2</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_3/checks.png">Ejecución 3</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-register_avatar_interest(v2-v3)/checks.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_2/checks.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_3/checks.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-register_avatar_interest(v2-v3)/checks.png" width="30%" />
+
+<br>
+<br>
+
+### 3. Añadir tareas (Hábito, Tarea diaria, Tarea por hacer, Recompensa) - Búsqueda de tareas - Eliminar tareas
+
+* Se evidencian los mismos defectos que los anteriores.
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2">Ejecución 2</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_3">Ejecución 3</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v2-v3)">VRT</a>
