@@ -18,16 +18,16 @@ Las PC disponibles para las pruebas son:
 * Detectar defectos de la aplicación a través de la realización de pruebas BDT.
 
 ## Funcionalidades a probar
-* login.
-* registro
+* Login.
+* Registro
 * Editar avatar
-* visualizar tarea
+* Visualizar tarea
 * Hábitos
 * Tareas pendientes
 * Tarea diarias
 * Recompensas
 * Realizar busqueda de tareas
-* crear equipo
+* Crear equipo
 * Invitar amigos a un equipo
 * Editar equipo
 * Invitar a una misión
