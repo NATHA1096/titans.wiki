@@ -46,11 +46,11 @@ Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi 
 
 <a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginSuccess.png">Ejecución 2</a>
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login/loginSuccess.png">VRT</a>
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v1-v2)/loginSuccess.png">VRT</a>
 
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-Chrome/loginSuccess.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginSuccess.png" width="30%" />
-<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login/loginSuccess.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v1-v2)/loginSuccess.png" width="30%" />
 
 <br>
 <br>
@@ -63,11 +63,11 @@ Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi 
 
 <a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_2/errorPassword.png">Ejecución 2</a>
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-register_avatar_interest/errorPassword.png">VRT</a>
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-register_avatar_interest(v1-v2)/errorPassword.png">VRT</a>
 
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_Chrome/errorPassword.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/register_avatar_interest_2/errorPassword.png" width="30%" />
-<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-register_avatar_interest/errorPassword.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-register_avatar_interest(v1-v2)/errorPassword.png" width="30%" />
 
 <br>
 <br>
@@ -80,11 +80,11 @@ Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi 
 
 <a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/buscarLeer%2030%20min.png">Ejecución 2</a>
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas/buscarLeer%2030%20min.png">VRT</a>
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/buscarLeer%2030%20min.png">VRT</a>
 
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_Chrome/buscarLeer%2030%20min.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/buscarLeer%2030%20min.png" width="30%" />
-<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas/buscarLeer%2030%20min.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/buscarLeer%2030%20min.png" width="30%" />
 
 <br>
 <br>
@@ -95,11 +95,11 @@ Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi 
 
 <a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/editarLeer%2060%20min.png">Ejecución 2</a>
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas/editarLeer%2060%20min.png">VRT</a>
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/editarLeer%2060%20min.png">VRT</a>
 
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_Chrome/editarLeer%2060%20min.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/editarLeer%2060%20min.png" width="30%" />
-<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas/editarLeer%2060%20min.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/editarLeer%2060%20min.png" width="30%" />
 
 <br>
 <br>
@@ -110,8 +110,8 @@ Ahora vamos a hacer comparaciones con ejecuciones pasadas de las pruebas, y asi 
 
 <a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/modalDesayunar%207AM.png">Ejecución 2</a>
 
-<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas/modalDesayunar%207AM.png">VRT</a>
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/modalDesayunar%207AM.png">VRT</a>
 
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_Chrome/modalDesayunar%207AM.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/adicion_busqueda_tareas_2/modalDesayunar%207AM.png" width="30%" />
-<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas/modalDesayunar%207AM.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-adicion_busqueda_tareas(v1-v2)/modalDesayunar%207AM.png" width="30%" />
