@@ -15,4 +15,7 @@
 A continuación se muestra un ejemplo utilizando la herramiento Backlog en donde se estan reportando los issues para este proyecto.
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/EjemploReporteIssues.PNG)
+
+***
+
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/ejemplo-formato-reporte.gif)
