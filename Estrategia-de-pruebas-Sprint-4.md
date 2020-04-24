@@ -1,0 +1,1 @@
+# Estrategia de pruebas Sprint 4
