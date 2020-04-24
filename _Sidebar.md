@@ -52,7 +52,7 @@
 
 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-4">Sprint 4</a>
   <ol>
-    <li> <a href="href="https://github.com/NATHA1096/titans/wiki/Formato-reporte-de-issues"> Formato reporte de 
+    <li> <a href="https://github.com/NATHA1096/titans/wiki/Formato-reporte-de-issues"> Formato reporte de 
      issues</a> </li>
     <li> <a href="https://github.com/NATHA1096/titans/wiki/Estrategia-de-pruebas-Sprint-4"> Estrategia de pruebas</a> 
       <ul>
