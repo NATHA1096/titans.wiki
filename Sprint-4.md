@@ -1,5 +1,3 @@
-# Sprint 4
-
 En esta sección encontrará la documentación realizada a lo largo del Sprint 4, en la cual se tiene el registro de las actividades y avances. Los objetivos para este sprint son los siguientes:
 
 * Implementar técnicas de Mutación y UX para las aplicaciones seleccionadas.
