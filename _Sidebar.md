@@ -55,10 +55,10 @@
     <li> <a href="https://github.com/NATHA1096/titans/wiki/Formato-reporte-de-issues"> Formato reporte de 
      issues</a> </li>
     <li> <a href="https://github.com/NATHA1096/titans/wiki/Estrategia-de-pruebas-Sprint-4"> Estrategia de pruebas</a> 
-      <ul>
-        <li><a>Habitica Web</a></li>
-        <li><a>Habitica Móvil</a></li>
-      </ul>
+ <ul>
+                    <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-4-Estrategia-de-pruebas-habitica-web">Habitica web</a></li>
+                   <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-4-Estrategia-de-pruebas-habitica-movil">Habitica Móvil</a></li>
+                  </ul>
     </li>
   </ol>
 </li>
