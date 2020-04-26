@@ -1,6 +1,6 @@
 En esta sección encontrará la documentación realizada a lo largo del Sprint 4, en la cual se tiene el registro de las actividades y avances. Los objetivos para este sprint son los siguientes:
 
-* Implementar técnicas de Mutación y UX para las aplicaciones seleccionadas.
+* Implementar técnicas de Mutación, generación de datos y UX para las aplicaciones seleccionadas.
 * Permitir crear una estrategia de prueba desde la interfaz gráfica y que esta sea ejecutada.
 
 Las estrategias de pruebas para este sprint se encuentran en la siguiente sección:
