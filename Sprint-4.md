@@ -5,8 +5,9 @@ En esta sección encontrará la documentación realizada a lo largo del Sprint 4
 * Implementar técnicas de Mutación y UX para las aplicaciones seleccionadas.
 * Permitir crear una estrategia de prueba desde la interfaz gráfica y que esta sea ejecutada.
 
-Las estrategias de pruebas para este sprint se encuentran en la siguiente sección: LINK.
-
+Las estrategias de pruebas para este sprint se encuentran en la siguiente sección:
+<a href="https://github.com/NATHA1096/titans/wiki/Sprint-4-Estrategia-de-pruebas">LINK.</a>
+              
 ## Repositorios
 * Front : https://github.com/amespinosa11/titans-front
 * Back: https://github.com/amespinosa11/titans-back
