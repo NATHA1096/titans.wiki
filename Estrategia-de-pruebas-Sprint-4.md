@@ -1,5 +1,3 @@
-# Estrategia de pruebas Sprint 4
-
 A continuación se lista la estrategia de pruebas de las aplicaciones a probar:
 
 <ul>
