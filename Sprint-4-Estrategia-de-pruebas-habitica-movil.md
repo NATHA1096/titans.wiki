@@ -48,11 +48,11 @@ Las maquinas disponibles para las pruebas son:
   * Enviar mensajes a miembros del equipo
 
 ## Tipos y niveles de pruebas
-Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando las herramienta calabash. Esto se realiza con el objetivo de detectar defectos en la aplicación. Para simular pruebas de regresión vamos a correr las mismas pruebas sobre 2 mutantes de nuestra aplicación base y documentar los errores encontrados en los mismos.
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Esto se realiza con el objetivo de detectar defectos en la aplicación. Para simular pruebas de regresión vamos a correr las mismas pruebas sobre 2 mutantes de nuestra aplicación base y documentar los errores encontrados en los mismos.
 
 ## Resultados
 
-Al correr un set de pruebas de las 15 funcionalidades, hemos encontrado 6 errores, los cuales estan formalmente reportados en https://titans.mantishub.io/login_page.php y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y levantar un script adecuado para nuestro siguiente sprint.
+Al correr un set de pruebas de las 15 funcionalidades, hemos encontrado 6 errores, los cuales estan formalmente reportados en https://grupo5.backlog.com/ y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y levantar un script adecuado para nuestro siguiente sprint.
 
 Por otra parte al ejecutar nuestros scripts en diferentes modelos tenemos las siguientes observaciones:
 
