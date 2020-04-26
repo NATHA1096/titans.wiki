@@ -4,7 +4,7 @@ En esta sección encontrará la documentación realizada a lo largo del Sprint 4
 * Permitir crear una estrategia de prueba desde la interfaz gráfica y que esta sea ejecutada.
 
 Las estrategias de pruebas para este sprint se encuentran en la siguiente sección:
-<a href="https://github.com/NATHA1096/titans/wiki/Sprint-4-Estrategia-de-pruebas">LINK.</a>
+<a href="https://github.com/NATHA1096/titans/wiki/Estrategia-de-pruebas-Sprint-4">LINK.</a>
               
 ## Repositorios
 * Front : https://github.com/amespinosa11/titans-front
