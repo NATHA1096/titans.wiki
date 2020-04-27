@@ -98,7 +98,7 @@ No logramos subir los mutantes al repositorio por el peso del material generado,
 
 ## Resultados experiencia de usuario
 
-
+![gif-UX-habiticamovil](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/uxHabitica.gif)
 
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.mp4)
 
