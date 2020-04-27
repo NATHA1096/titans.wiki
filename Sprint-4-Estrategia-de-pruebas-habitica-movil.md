@@ -98,7 +98,7 @@ No logramos subir los mutantes al repositorio por el peso del material generado,
 
 ## Resultados experiencia de usuario
 
-Durante nuestra experiencia vimos ausencia de simplicidad en la aplicación, aunque bastante con creatividad y diversidad, con mucho colorido pero da la impresión que no fuera un diseño tan profesional. 
+Durante nuestra experiencia vimos ausencia de simplicidad en la aplicación, aunque con bastante creatividad y diversidad, con mucho colorido pero da la impresión que no fuera un diseño tan profesional. 
 
 Su navegabilidad y facilidad para encontrar contenido no es tan sencilla como para lo que sirve realmente la aplicación. Lo que se quiere decir, es que la aplicación no hace un gran aporte a la persona que la usa como para ser tan compleja en su navegabilidad.
 
