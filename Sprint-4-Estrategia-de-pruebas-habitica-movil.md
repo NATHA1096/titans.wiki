@@ -100,7 +100,7 @@ No logramos subir los mutantes al repositorio por el peso del material generado,
 
 ![gif-UX-habiticamovil](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/uxHabitica.gif)
 
-[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.mp4)
+[Click aquí para descargar todo el video.](https://drive.google.com/file/d/1VtV7u8xz7ngV6PL4bmf7n680SH0UOIvO/view?usp=sharing)
 
 El repositorio con las pruebas de nuestro proyecto es el siguiente: https://github.com/NATHA1096/testing-scripts. 
 
