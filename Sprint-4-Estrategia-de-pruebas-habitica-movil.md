@@ -92,18 +92,17 @@ Utilizamos los siguientes 5 operadores de mutación:
 | 4	=	InvalidKeyIntentPutExtra |
 | 5	=	InvalidLabel |
 
-Los 50 mutantes fueron generados correctamente y se compilaron bien debido a que generó el apk firmado y sin firmar para cada mutante.
+Los 50 mutantes fueron generados correctamente y se compilaron bien debido ya que generó el apk firmado y sin firmar para cada mutante.
 
-A continuación se van a mostrar 5 de los mutantes generados en el siguiente enlace: (adjuntas esta carpeta en el repo de titans y la linkeas)
+No logramos subir los mutantes al repositorio por el peso del material generado, sin embargo si en las entregas posteriores es requerida, podemos seleccionar la información mas indispensable para compartirla.
 
 ## Resultados experiencia de usuario
 
 
 
-A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts. 
+[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.mp4)
+
+El repositorio con las pruebas de nuestro proyecto es el siguiente: https://github.com/NATHA1096/testing-scripts. 
 
 * <a href="https://github.com/NATHA1096/testing-scripts/tree/master/HabiticaMovil/Calabash">BDT</a>
-
-
-[Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.mp4)
 
