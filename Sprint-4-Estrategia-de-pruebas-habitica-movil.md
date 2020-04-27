@@ -26,8 +26,7 @@ Las maquinas disponibles para las pruebas son:
   * Detectar defectos de la aplicación a través de pruebas BDT.
   * Ejecutar pruebas utilizando una matriz de dispositivos.
   * Identificar la efectividad de las pruebas corriendo las mismas sobre al menos 2 mutaciones de la aplicación.
-  * Identificar los defectos inyectados y determinar a qué tipo de mutación pertenecen y si fueron halladas por  
-    nuestro set de pruebas.
+  * Identificar los defectos inyectados y determinar a qué tipo de mutación pertenecen y si fueron halladas por nuestro set de pruebas.
 
 ## Funcionalidades a probar
   * Login
