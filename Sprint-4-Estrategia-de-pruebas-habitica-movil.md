@@ -47,16 +47,28 @@ Las maquinas disponibles para las pruebas son:
   * Enviar mensajes a miembros del equipo
 
 ## Tipos y niveles de pruebas
-Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Para esta iteración hemos decidido implementar las mismas pruebas pero sobre mutantes de la aplicación base. Esto se realiza con el objetivo de asegurar la efectividad de nuestras pruebas de acuerdo a los defectos encontrados sobre nuestra aplicación base. Para simular pruebas de regresión vamos a correr las mismas pruebas sobre 2 mutantes de nuestra aplicación base y documentar los errores encontrados en los mismos.
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Para esta iteración hemos decidido implementar las mismas pruebas pero sobre mutantes de la aplicación base. Esto se realiza con el objetivo de asegurar la efectividad de nuestras pruebas de acuerdo a los defectos encontrados sobre nuestra aplicación base. Para simular pruebas de regresión vamos a correr las mismas pruebas sobre 2 mutantes de la aplicación base y documentar los errores encontrados en los mismos.
 
 ## Resultados
 
-Al correr un set de pruebas de las 15 funcionalidades, hemos encontrado 6 errores, los cuales estan formalmente reportados en https://grupo5.backlog.com/ y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y levantar un script adecuado para nuestro siguiente sprint.
+Al correr un set de pruebas de las 15 funcionalidades, hemos encontrado 6 errores sobre la aplicación base, los cuales estan formalmente reportados en https://grupo5.backlog.com/ y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y levantar un script adecuado para nuestro siguiente sprint.
 
 Por otra parte al ejecutar nuestros scripts en diferentes modelos tenemos las siguientes observaciones:
 
-De entrada el Moto X no permitió instalar Habitica por tener una version de android obsoleta, para el samsung 
-se corrió el mismo test de pruebas pero ocasionalmente por la distribución en pantalla los scripts fallaban, es probable que se incurra en flaky test si hacemos uso de retardos ya que era la forma que se encontraba para que el script corriera en ciertas pantallas, por otro lado el tema de la ubicación del click dio problemas por la distribución de pantallas en ciertas vistas. Finalmente nos ha dado algo de dificultad el no conocer el DOM desde la aplicación (calabash), porque debemos ir al código y tomar muchos elementos que en ocasiones no es fácil detectar, en este punto es donde quedamos con la incógnita de, ¿Que se hace si no se tiene el código fuente a la mano y debemos generar unos scripts?, por otra parte, ¿Como podríamos generar datos aleatorios utilizando calabash, pensando mas como testers que como desarrolladores?.
+En el samsung se corrió el mismo test de pruebas pero ocasionalmente por la distribución en pantalla los scripts fallaban, es probable que se incurra en flaky test si hacemos uso de retardos ya que era la forma que se encontraba para que el script corriera en ciertas pantallas, por otro lado el tema de la ubicación del click dio problemas por la distribución de pantallas en ciertas vistas. Por otra parte hemos trabajo con las 2 herramientas para crear las mutaciones de la aplicación, por un lado Mdroid y por el otro MutAPK, a continuación compartimos los resultados de las pruebas con ambas herramientas.
+
+### Mdroid
+Para hacer uso de esta herramienta descargamos el codigo fuente de Habitica y corrimos las instrucciones necesarias para la mutación, de la cual se nos han generado solo 2 mutaciones, para la primera mutación el código no logro compilar como se comparte en la siguiente imagen:
+
+![png-Mdroid](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
+
+Puede ser considerado como Nacido muerto, en segundo lugar tenemos una mutación que no logro un cambio considerable en la aplicación, por lo cual la aplicación corrió sin problemas, finalmente de un par de horas de analizar todo el contexto, hemos visto que es poco probable un correcto funcionamiento con Mdroid, ya que el código esta 90% en Kotlin, y las mutaciones son factibles sobre Java, por ello estas pruebas de mutación con Mdroid no han sido del todo exitosas.
+
+### MutAPK
+
+La implementación de las mutaciones con esta herramienta en teoría es mucho mas sencilla, pero lamentablemente tuvimos de principio problemas para ejecutarla ya que el .jar version 1.0.0 tiene problemas, se logro ejecutar con el .jar versión 0.0.1 en el cual logro levantar la herramienta correctamente, pero p[ara habitica Móvil los mutantes no se crearon, los carpetas salieron vacías, finalmente se decidió llevar un ejercicio de mutación con la aplicación My expenses el cual relacionaremos a continuación, finalmente cabe acotar que no levantamos scripts de pruebas para my expenses ya que nuestro grupo ha trabajado con habitica Movil y web por ser solo de 3 integrantes y nos ha parecido mas eficaz invertir el tiempo en mejorar y hacer crecer lo que tenemos tanto en scripts como en desarrollo de la herramienta de pruebas.
+
+![png-mutapk](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
 
 A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts. 
 
@@ -65,4 +77,3 @@ A continuación se muestran las resultados de las pruebas realizadas. El reposit
 
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.mp4)
 
-![gif-Login-habiticamovil](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
