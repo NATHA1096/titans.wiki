@@ -27,6 +27,7 @@ Las maquinas disponibles para las pruebas son:
   * Ejecutar pruebas utilizando una matriz de dispositivos.
   * Identificar la efectividad de las pruebas corriendo las mismas sobre al menos 2 mutaciones de la aplicación.
   * Identificar los defectos inyectados y determinar a qué tipo de mutación pertenecen y si fueron halladas por nuestro set de pruebas.
+  * Realización de pruebas de experiencia de usuario.
 
 ## Funcionalidades a probar
   * Login
@@ -72,11 +73,10 @@ La implementación de las mutaciones con esta herramienta en teoría es mucho ma
 
 ### Mutación con My expenses
  
-Para el desarrollo del ejercicio se generaron 50 mutantes por medio de la siguiente instrucción: ejecutamos el siguiente comando:
+Para el desarrollo del ejercicio se generaron 50 mutantes por medio de la siguiente instrucción:
 `java -jar .\target\MutAPK-0.0.1.jar .\my-expenses-3-0-3-1.apk org.totschnig.myexpenses .\mutants\ .\extra\ .\ true 50`, en la siguiente imagen se aprecian los resultados del ejercicio:
 
 ![png-myexpenses](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
-![png-myexpenses2](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
 
 Utilizamos los siguientes 5 operadores de mutación:
 
@@ -91,6 +91,10 @@ Utilizamos los siguientes 5 operadores de mutación:
 Los 50 mutantes fueron generados correctamente y se compilaron bien debido a que generó el apk firmado y sin firmar para cada mutante.
 
 A continuación se van a mostrar 5 de los mutantes generados en el siguiente enlace: (adjuntas esta carpeta en el repo de titans y la linkeas)
+
+## Resultados experiencia de usuario
+
+
 
 A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts. 
 
