@@ -62,13 +62,35 @@ Para hacer uso de esta herramienta descargamos el codigo fuente de Habitica y co
 
 ![png-Mdroid](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
 
-Puede ser considerado como Nacido muerto, en segundo lugar tenemos una mutación que no logro un cambio considerable en la aplicación, por lo cual la aplicación corrió sin problemas, finalmente de un par de horas de analizar todo el contexto, hemos visto que es poco probable un correcto funcionamiento con Mdroid, ya que el código esta 90% en Kotlin, y las mutaciones son factibles sobre Java, por ello estas pruebas de mutación con Mdroid no han sido del todo exitosas.
+Puede ser considerado como Nacido muerto, en segundo lugar tenemos una mutación que no logro un cambio considerable en la aplicación, por lo cual la aplicación corrió sin problemas, finalmente despues de un par de horas de analizar todo el contexto, hemos visto que es poco probable un correcto funcionamiento con Mdroid, ya que el código esta 90% en Kotlin, y las mutaciones son factibles sobre Java, por ello estas pruebas de mutación con Mdroid no han sido del todo exitosas.
 
 ### MutAPK
 
 La implementación de las mutaciones con esta herramienta en teoría es mucho mas sencilla, pero lamentablemente tuvimos de principio problemas para ejecutarla ya que el .jar version 1.0.0 tiene problemas, se logro ejecutar con el .jar versión 0.0.1 en el cual logro levantar la herramienta correctamente, pero p[ara habitica Móvil los mutantes no se crearon, los carpetas salieron vacías, finalmente se decidió llevar un ejercicio de mutación con la aplicación My expenses el cual relacionaremos a continuación, finalmente cabe acotar que no levantamos scripts de pruebas para my expenses ya que nuestro grupo ha trabajado con habitica Movil y web por ser solo de 3 integrantes y nos ha parecido mas eficaz invertir el tiempo en mejorar y hacer crecer lo que tenemos tanto en scripts como en desarrollo de la herramienta de pruebas.
 
 ![png-mutapk](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
+
+### Mutación con My expenses
+ 
+Para el desarrollo del ejercicio se generaron 50 mutantes por medio de la siguiente instrucción: ejecutamos el siguiente comando:
+`java -jar .\target\MutAPK-0.0.1.jar .\my-expenses-3-0-3-1.apk org.totschnig.myexpenses .\mutants\ .\extra\ .\ true 50`, en la siguiente imagen se aprecian los resultados del ejercicio:
+
+![png-myexpenses](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
+![png-myexpenses2](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/LoginHabitica.gif)
+
+Utilizamos los siguientes 5 operadores de mutación:
+
+| Operadores de mutación |
+|----|
+| 1	=	ActivityNotDefined |
+| 2	=	DifferentActivityIntentDefinition |
+| 3	=	InvalidActivityName |
+| 4	=	InvalidKeyIntentPutExtra |
+| 5	=	InvalidLabel |
+
+Los 50 mutantes fueron generados correctamente y se compilaron bien debido a que generó el apk firmado y sin firmar para cada mutante.
+
+A continuación se van a mostrar 5 de los mutantes generados en el siguiente enlace: (adjuntas esta carpeta en el repo de titans y la linkeas)
 
 A continuación se muestran las resultados de las pruebas realizadas. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts. 
 
