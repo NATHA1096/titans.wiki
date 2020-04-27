@@ -47,7 +47,7 @@ Las maquinas disponibles para las pruebas son:
   * Enviar mensajes a miembros del equipo
 
 ## Tipos y niveles de pruebas
-Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Esto se realiza con el objetivo de detectar defectos en la aplicación. Para simular pruebas de regresión vamos a correr las mismas pruebas sobre 2 mutantes de nuestra aplicación base y documentar los errores encontrados en los mismos.
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Para esta iteración hemos decidido implementar las mismas pruebas pero sobre mutantes de la aplicación base. Esto se realiza con el objetivo de asegurar la efectividad de nuestras pruebas de acuerdo a los defectos encontrados sobre nuestra aplicación base. Para simular pruebas de regresión vamos a correr las mismas pruebas sobre 2 mutantes de nuestra aplicación base y documentar los errores encontrados en los mismos.
 
 ## Resultados
 
