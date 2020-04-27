@@ -98,11 +98,24 @@ No logramos subir los mutantes al repositorio por el peso del material generado,
 
 ## Resultados experiencia de usuario
 
+Durante nuestra experiencia vimos ausencia de simplicidad en la aplicación, aunque bastante con creatividad y diversidad, con mucho colorido pero da la impresión que no fuera un diseño tan profesional. 
+
+Su navegabilidad y facilidad para encontrar contenido no es tan sencilla como para lo que sirve realmente la aplicación. Lo que se quiere decir, es que la aplicación no hace un gran aporte a la persona que la usa como para ser tan compleja en su navegabilidad.
+
+No es tan fácil aprender a usar el software, porque su usabilidad requiere un contexto de uso y un objetivo que el usuario quiere alcanzar, y en nuestro caso no le vemos el 100% de utilidad. En este sentido, si es para llevar solo un esquema de tareas pudiera ser facil de principio, si fuera solo eso, pero cuenta con demasiadas caraterísticas adicionales que es muy probable que más del 70% de los usuarios no utilice.
+
+Nuestra sesión de pruebas fue corta, podria decirse que remota y sin moderador por lo que se pudo obtener 
+información cuantitativa de tiempos de uso (tiempo por tarea, porcentaje de terminación de tareas), y alineamiento de reacciones (faciales, corporalez, voz) con tareas, funcionalidades y pantallas específicas.
+
+A continuación esta el material recolectado, el video toma aproximadamente 7 minutos y nos da una gran impresión de la usabilidad de la aplicación.
+
 ![gif-UX-habiticamovil](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/uxHabitica.gif)
 
 [Click aquí para descargar todo el video.](https://drive.google.com/file/d/1VtV7u8xz7ngV6PL4bmf7n680SH0UOIvO/view?usp=sharing)
 
-El repositorio con las pruebas de nuestro proyecto es el siguiente: https://github.com/NATHA1096/testing-scripts. 
+# Repositorio con scripts
+
+https://github.com/NATHA1096/testing-scripts. 
 
 * <a href="https://github.com/NATHA1096/testing-scripts/tree/master/HabiticaMovil/Calabash">BDT</a>
 
