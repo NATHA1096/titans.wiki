@@ -63,5 +63,15 @@ Se van a realizar pruebas a nivel sistema de tipo Random y pruebas de aceptació
 A continuación se muestran los resultados obtenidos al ejecutar las distintas pruebas anteriormente mencionadas.
 
 ### Resultados UX
-Para estas pruebas se rea
+Para estas pruebas se realizan dos escenarios. El primero con una persona algo habituada con la aplicación y el segundo con una persona que nunca ha utilizado esta aplicación.
+
+* Escenario 1: Usuario antiguo de la aplicación.
+En esta prueba se realiza un vídeo de aproximadamente 10 minutos en donde se recorren todas las funcionalidades y se intenta seguir un diagrama de navegación. Dentro de estas pruebas se siente una aplicación bastante completa en cuanto a sus funcionalidades, sin embargo esto también genera que su grado de complejidad para el uso sea mucho mayor.
+
+La primera vista "Dashboard" cuanta con muchos tableros en los que se dividen tareas dentro de las categorías de hábitos, tarea diaria, tareas y recompensas, y esto llega a confundir al usuario de su uso. Una alternativa para manejar eso seria tener una sola pila de tareas que se pueden etiquetar dentro de las diferentes categorías mencionadas anteriormente.Y también estas columnas representen el progreso de cada una.
+
+También se podria simplificar la barra de navegación, pensando mejor en las funcionalidades y analizando cuales son las que generan más valor a los usuarios según la propuesta ofrecida por la aplicación.
+
+Adicionalmente, se encontró un bug a la hora de filtrar los usuarios de un equipo. El reporte de esete issue se encuentra documentado en Backlog.
+
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/habitica-web.gif)
