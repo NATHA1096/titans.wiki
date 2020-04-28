@@ -58,3 +58,10 @@ Base de Datos: Mongo DB
 
 * ## Tipos y niveles de pruebas
 Se van a realizar pruebas a nivel sistema de tipo Random y pruebas de aceptación para evaluar la usabilidad de la aplicación. Además se van a realizar más scripts E2E para las funcionalidades que faltan dentro de la listas seleccionada.
+
+* ## Resultados
+A continuación se muestran los resultados obtenidos al ejecutar las distintas pruebas anteriormente mencionadas.
+
+### Resultados UX
+Para estas pruebas se rea
+![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/habitica-web.gif)
