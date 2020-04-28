@@ -72,6 +72,6 @@ La primera vista "Dashboard" cuanta con muchos tableros en los que se dividen ta
 
 También se podria simplificar la barra de navegación, pensando mejor en las funcionalidades y analizando cuales son las que generan más valor a los usuarios según la propuesta ofrecida por la aplicación.
 
-Adicionalmente, se encontró un bug a la hora de filtrar los usuarios de un equipo. El reporte de esete issue se encuentra documentado en [Backlog](https://grupo5.backlog.com/).
+Adicionalmente, se encontró un bug a la hora de filtrar los usuarios de un equipo. El reporte de este issue se encuentra documentado en [Backlog](https://grupo5.backlog.com/).
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/habitica/habitica-web.gif)
