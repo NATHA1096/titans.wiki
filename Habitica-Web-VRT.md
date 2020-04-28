@@ -142,6 +142,12 @@ Ahora vamos a hacer comparaciones con ejecuciones 2 y 3 de las pruebas, y asi po
 
 * En la ejecución 3 aparece un cono de helado junto al avatar al iniciar sesión, y tambien se evidencian cambios en el avatar.
 
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginSuccess.png">Ejecución 2</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginSuccess.png">Ejecución 3</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v2-v3)/loginSuccess.png">VRT</a>
+
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-2/loginSuccess.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginSuccess.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v2-v3)/loginSuccess.png" width="30%" />
