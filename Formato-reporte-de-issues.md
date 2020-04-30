@@ -12,7 +12,7 @@
 | Descripción - Observaciones adicionales | En este espacio se deben incluir  |
 | Archivos | En esta sección se deben incluir imágenes, vídeos o logs  que permitan al desarrollador tener más información. |
 
-A continuación se muestra un ejemplo utilizando la herramiento Backlog en donde se estan reportando los issues para este proyecto.
+A continuación se muestra un ejemplo utilizando la herramiento Backlog en donde se estan reportando los issues para este proyecto, los puede ver en el siguiente [LINK](https://grupo5.backlog.com/projects/HABITICAERRORES)..
 
 ![alt-text](https://github.com/NATHA1096/titans/blob/master/images/EjemploReporteIssues.PNG)
 
