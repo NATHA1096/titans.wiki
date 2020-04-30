@@ -1,4 +1,4 @@
-Se definio realizar pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar los screenshots tomados en las pruebas E2E para ambos navegadores (Chrome y Firefox) y ver visualmente las comparaciones entre ambos.
+Se definio realizar pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar los screenshots tomados en las pruebas E2E para ambos navegadores (Chrome y Firefox) y ver visualmente las comparaciones entre ambos. También usamosos VRT para comparar los screens de cada ejecución de los scripts E2E y BDT
 
 ## VRT - Chrome vs Firefox - Resultados obtenidos
 
@@ -189,6 +189,27 @@ Ahora vamos a hacer comparaciones con ejecuciones 3 y 4 de las pruebas, y asi po
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-3/loginSuccess.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/login-4/loginSuccess.png" width="30%" />
 <img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Screenshots/VRT-login(v3-v4)/loginSuccess.png" width="30%" />
+
+<br>
+<br>
+
+## VRT - BDT - Defectos encontrados
+
+Ahora vamos a hacer comparaciones con ejecuciones de las pruebas BDT-Cucumber, y asi poder detectar algunos defectos:
+
+### 1. Crear un equipo y editarlo
+
+* Después de crear un equipo, en el modal para editarlo ya no aparecen dos textos como obligatorios (*) (Privacy Settings y Description)
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/BDT-Cucumber%20Screenshots/crear-editar-equipo/editDescription.png">Ejecución 1</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/BDT-Cucumber%20Screenshots/crear-editar-equipo_2/editDescription.png">Ejecución 2</a>
+
+<a href="https://github.com/NATHA1096/titans/blob/master/images/habitica/BDT-Cucumber%20Screenshots/VRT/editDescription.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/BDT-Cucumber%20Screenshots/crear-editar-equipo/editDescription.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/BDT-Cucumber%20Screenshots/crear-editar-equipo_2/editDescription.png" width="30%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica/BDT-Cucumber%20Screenshots/VRT/editDescription.png" width="30%" />
 
 <br>
 <br>
