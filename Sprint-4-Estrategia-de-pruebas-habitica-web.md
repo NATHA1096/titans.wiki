@@ -57,10 +57,13 @@ Base de Datos: Mongo DB
   * Enviar mensajes a miembros del equipo
 
 * ## Tipos y niveles de pruebas
-Se van a realizar pruebas a nivel sistema de tipo Random y pruebas de aceptación para evaluar la usabilidad de la aplicación. Además se van a realizar más scripts E2E para las funcionalidades que faltan dentro de la listas seleccionada.
+Se van a realizar pruebas a nivel sistema de tipo Random y pruebas de aceptación para evaluar la usabilidad de la aplicación. Además se van a realizar más scripts E2E para las funcionalidades que faltan dentro de la listas seleccionada utilizando la herramienta Cypress, esto se realiza con el objetivo de detectar más defectos en la aplicación probando otras funcionalidades diferentes. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts
 
 * ## Resultados
 A continuación se muestran los resultados obtenidos al ejecutar las distintas pruebas anteriormente mencionadas.
+
+* <a href="https://github.com/NATHA1096/titans/wiki/Sprint-4-Habitica-Web-E2E">E2E</a>
+* <a href="https://github.com/NATHA1096/titans/wiki/Sprint-4-Habitica-Web-VRT">VRT</a>
 
 ### Resultados UX
 Para estas pruebas se realizan dos escenarios. El primero con una persona algo habituada con la aplicación y el segundo con una persona que nunca ha utilizado esta aplicación.
