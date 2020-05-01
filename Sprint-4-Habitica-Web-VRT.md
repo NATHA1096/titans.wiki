@@ -1,6 +1,6 @@
 Para este sprint se realizaron más pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar los nuevos screenshots que se tomaron en este Sprint y poder detectar más defectos.
 
-Los defectos que se reportaron el Sprint pasado están en el siguiente [LINK](https://github.com/NATHA1096/titans/wiki/Habitica-Web-VRT), los cuales tenemos registrados en la siguiente herramienta de Backlog: https://grupo5.backlog.com/projects/HABITICAERRORES
+Los defectos que se reportaron el Sprint pasado están en el siguiente [LINK](https://github.com/NATHA1096/titans/wiki/Habitica-Web-VRT), los cuales tenemos registrados en la siguiente [herramienta de Backlog](https://grupo5.backlog.com/projects/HABITICAERRORES)
 
 A continuación dejamos registro de los nuevos defectos encontrados:
 
