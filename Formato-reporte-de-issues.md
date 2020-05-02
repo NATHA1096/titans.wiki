@@ -14,8 +14,8 @@
 
 A continuación se muestra un ejemplo utilizando la herramiento Backlog en donde se estan reportando los issues para este proyecto, los puede ver en el siguiente [LINK](https://grupo5.backlog.com/projects/HABITICAERRORES)..
 
-![alt-text](https://github.com/NATHA1096/titans/blob/master/images/EjemploReporteIssues.PNG)
+![alt-text](https://github.com/NATHA1096/titans/blob/master/images/FormatoReporteFinal.PNG)
 
 ***
 
-![alt-text](https://github.com/NATHA1096/titans/blob/master/images/ejemplo-formato-reporte.gif)
+![alt-text](https://github.com/NATHA1096/titans/blob/master/images/formatoReporteFinal.gif)
