@@ -7,8 +7,41 @@ Aca vamos a hacer nuevos scripts para las siguientes funcionalidades faltantes:
   * crear equipo
   * invitar amigos a un equipo
   * editar equipo
-  * invitar a una mision
   * visualizar miembros del equipo
   * enviar mensajes a miembros del equipo
+  * eliminar equipo
 
-A continuación se muestra el detalle de los escenarios exitosos y fallidos que se ejecutaron para cada una de las funcionalidades mencionadas anteriormente:
+A continuación se muestra el detalle de los escenarios positivos y negativos que se ejecutaron para cada una de las funcionalidades mencionadas anteriormente:
+
+## Crear equipo - Editar equipo- Eliminar equipo
+
+1. Crear equipo(Party).
+2. Editar equipo dejando el nombre vacio.
+3. Editar equipo satisfactoriamente.
+4. Eliminar equipo.
+
+![](https://j.gifs.com/Jy96nJ.gif)
+
+[Click aqui para ver directamente el video.](https://j.gifs.com/Jy96nJ.gif)
+
+[Click aqui para ver los screenshots de Chrome](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/crear_editar_eliminar_equipo)
+
+## Invitar amigos a un equipo - Ver miembros del equipo- Enviar mensajes a miembros del equipo - Invitar amigos a un equipo
+
+1. Crear equipo(Party).
+2. Ver los miembros de un equipo.
+3. Enviar un mensaje vacio a los miembros del equipo.
+4. Enviar un mensaje a los miembros del equipo satisfactoriamente.
+5. Invitar amigos a un equipo (Usuario no existente).
+6. Invitar amigos a un equipo (Parámetro inválido).
+7. Invitar amigos a un equipo satisfactoriamente.
+
+![gif1](https://j.gifs.com/r8lkx4.gif)
+
+![gif2](https://j.gifs.com/nx951R.gif)
+
+[Click aqui para ver directamente el video parte 1.](https://j.gifs.com/r8lkx4.gif)
+<br>
+[Click aqui para ver directamente el video parte 2.](https://j.gifs.com/nx951R.gif)
+
+[Click aqui para ver los screenshots de Chrome](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/invitar_visualizar_escribir_miembros_equipo)
