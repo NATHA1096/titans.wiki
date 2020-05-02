@@ -36,7 +36,7 @@ A continuación se muestra el detalle de los escenarios positivos y negativos qu
 6. Invitar amigos a un equipo (Parámetro inválido).
 7. Invitar amigos a un equipo satisfactoriamente.
 
-![gif1](https://j.gifs.com/r8lkx4.gif)
+![gif1](https://github.com/NATHA1096/titans/blob/master/images/habitica/E2E%20Videos/invitar_visualizar_escribir_miembros_equipo_1.gif)
 
 ![gif2](https://j.gifs.com/nx951R.gif)
 
