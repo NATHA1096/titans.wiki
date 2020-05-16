@@ -66,7 +66,7 @@
 
 <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-5">Sprint 5</a>
         <ol>  
-                <li><a href="">Estrategia de pruebas</a>
+                <li><a href="https://github.com/NATHA1096/titans/wiki/Estrategia-de-pruebas-Sprint-5">Estrategia de pruebas</a>
  <ul>
                     <li><a href="">Habitica web</a></li>
                    <li><a href="">Habitica Móvil</a></li>
