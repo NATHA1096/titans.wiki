@@ -12,3 +12,4 @@ En esta sección encontrará la documentación realizada a lo largo del Sprint 5
 * Scripts: https://github.com/NATHA1096/testing-scripts
 * Cypress-worker: https://github.com/amespinosa11/cypress-worker
 * Random-worker-móvil: https://github.com/amespinosa11/random-worker-movil
+* Backlog reporte de issues: https://grupo5.backlog.com/projects/HABITICAERRORES
