@@ -1,6 +1,6 @@
 A continuación se lista la estrategia de pruebas de las aplicaciones a probar:
 
 <ul>
-            <li><a href="">Habitica Web</a></li>
+            <li><a href="https://github.com/NATHA1096/titans/wiki/Sprint-5-Estrategia-de-pruebas-habitica-web">Habitica Web</a></li>
             <li><a href="">Habitica Móvil</a></li>
         </ul>
