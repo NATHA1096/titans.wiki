@@ -34,6 +34,7 @@ Base de Datos: Mongo DB
 * ## Objetivos del proceso de pruebas
 
   * Utilizar generación de datos en más scripts.
+  * Generar scripts para nuevas funcionalidades.
   * Ejecución de pruebas de sobre la aplicación web.
   * Generación de reportes sobre las pruebas realizadas.
   * Detectar más defectos de la aplicación a través de las pruebas realizadas.
