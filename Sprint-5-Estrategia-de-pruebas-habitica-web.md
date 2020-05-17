@@ -61,8 +61,10 @@ Base de Datos: Mongo DB
 
 * ## Resultados
 Los scripts E2E-Cypress ejecutados  sobre la aplicación para detectar más defectos son los siguiente:
-[PRIMEROS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Habitica-Web-E2E)
-[SEGUNDOS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Sprint-4-Habitica-Web-E2E)
+
+* [PRIMEROS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Habitica-Web-E2E)
+* [SEGUNDOS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Sprint-4-Habitica-Web-E2E)
+
 A continuación se muestran los resultados obtenidos al ejecutar las distintas pruebas anteriormente mencionadas.
 
 * <a href="">VRT</a>
