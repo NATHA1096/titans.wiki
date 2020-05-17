@@ -49,12 +49,15 @@ Base de Datos: Mongo DB
   * Tarea diarias
   * Recompensas
   * Realizar búsqueda de tareas
+  * Editar tareas (Hábitos, Pendientes, Diarias, Recompensas)
+  * Eliminar tareas (Hábitos, Pendientes, Diarias, Recompensas)
   * Crear equipo
   * Invitar amigos a un equipo
   * Editar equipo
   * Invitar a una misión
   * Visualizar miembros del equipo
   * Enviar mensajes a miembros del equipo
+  * Eliminar equipo
 
 * ## Tipos y niveles de pruebas
 ..... Se van a ejecutar nuevamente las pruebas E2E sobre las funcionalidades mencionadas anteriormente, también se va hacer uso de la herramienta VRT con el objetivo de detectar más defectos en la aplicación. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts
