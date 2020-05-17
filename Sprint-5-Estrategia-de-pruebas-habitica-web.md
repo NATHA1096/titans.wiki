@@ -56,9 +56,15 @@ Base de Datos: Mongo DB
   * Invitar amigos a un equipo
   * Editar equipo
   * Invitar a una misión
+  * Abandonar una misión
   * Visualizar miembros del equipo
   * Enviar mensajes a miembros del equipo
   * Eliminar equipo
+  * Crear un desafío
+  * Unirse a un desafío
+  * Editar un desafío
+  * Elegir un ganador para un desafío
+  * Terminar un desafío
 
 * ## Tipos y niveles de pruebas
 ..... Se van a ejecutar nuevamente las pruebas E2E sobre las funcionalidades mencionadas anteriormente, también se va hacer uso de la herramienta VRT con el objetivo de detectar más defectos en la aplicación. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts
