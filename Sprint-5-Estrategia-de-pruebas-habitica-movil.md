@@ -68,10 +68,14 @@ Las maquinas disponibles para las pruebas son:
 Teniendo en cuenta que el tutor realizó una modificación sobre la herramienta mutAPK, fué posible generar los mutantes para la aplicación móvil de habítica ya que en el pasado sprint no se había podido por errores que quedaron documentados en el siguiente [LINK-Sprint 4](https://github.com/NATHA1096/titans/wiki/Sprint-4-Estrategia-de-pruebas-habitica-movil).
 
 Para este caso se generaron 10 mutantes por medio de la siguiente instrucción:
-`java -jar .\target\MutAPK-0.0.1.jar .\com.habitrpg.android.habitica.apk com.habitrpg.android.habitica .\mutants\ .\extra\ .\ true 10`, en la siguiente imagen se aprecian los resultados:
 
-![](https://github.com/NATHA1096/titans/blob/master/images/habitica%20Android%20imagenes/mutantesGenerados.JPG)
-![](https://github.com/NATHA1096/titans/blob/master/images/habitica%20Android%20imagenes/mutantes.JPG)
+`java -jar .\target\MutAPK-0.0.1.jar .\com.habitrpg.android.habitica.apk com.habitrpg.android.habitica .\mutants\ .\extra\ .\ true 10`
+
+En la siguiente imagen se aprecian los resultados:
+
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica%20Android%20imagenes/mutantesGenerados.JPG" width="60%" />
+<img src="https://github.com/NATHA1096/titans/blob/master/images/habitica%20Android%20imagenes/mutantes.JPG" width="30%" />
+<br>
 
 Para la configuración de los operadores de mutación escogimos 4 los cuales tenian que ser de tipo AST para que funcionaran con esta herramienta:
 
@@ -84,7 +88,20 @@ Para la configuración de los operadores de mutación escogimos 4 los cuales ten
 
 Los 10 mutantes fueron generados correctamente y se compilaron bien debido a que generó el apk firmado y sin firmar para cada mutante.
 
-No logramos subir los mutantes al repositorio por el peso del material generado, sin embargo si en las entregas posteriores es requerida, podemos seleccionar la información mas indispensable para compartirla.
+Cantidad de mutantes generados:
+
+| Tipo de mutante | Cantidad de mutantes |
+|----| ----|
+| DifferentActivityIntentDefinition | 1 |
+| InvalidKeyIntentPutExtra | 1 |
+| NullIntent | 1 |
+| NullValueIntentPutExtra | 7 |
+
+Enlaces para ver un ejemplo de mutante generado para cada operador:
+[DifferentActivityIntentDefinition]()
+[InvalidKeyIntentPutExtra]()
+[NullIntent]()
+[NullValueIntentPutExtra]()
 
 # Repositorio con scripts
 
