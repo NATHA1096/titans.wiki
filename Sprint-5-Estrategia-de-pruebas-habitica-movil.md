@@ -99,13 +99,13 @@ Cantidad de mutantes generados:
 
 Enlaces para ver un ejemplo de mutante generado para cada operador:
 
-[DifferentActivityIntentDefinition]()
+[DifferentActivityIntentDefinition](https://uniandes-my.sharepoint.com/:u:/g/personal/na_alvarezc_uniandes_edu_co/EbbkSgtJ1EBGg0pvVLU8YT4BdP0WUF7crKhqsFSFHC3dRA?e=FJZFYf)
 
-[InvalidKeyIntentPutExtra]()
+[InvalidKeyIntentPutExtra](https://uniandes-my.sharepoint.com/:u:/g/personal/na_alvarezc_uniandes_edu_co/EcJdxUjciI9DnHqQSrvNEnwBNGp0plAEj7U4irBC5fXCWQ?e=4o1Uzk)
 
-[NullIntent]()
+[NullIntent](https://uniandes-my.sharepoint.com/:u:/g/personal/na_alvarezc_uniandes_edu_co/EXQIwjMKFT5CufALRyNajTgB1Fkn_sm5JzuVHgkPRK592Q?e=Pb2vu5)
 
-[NullValueIntentPutExtra]()
+[NullValueIntentPutExtra](https://uniandes-my.sharepoint.com/:u:/g/personal/na_alvarezc_uniandes_edu_co/EcBwaHAFBY9OrgDFyt0jYvQBw41h5F_JsUO7DI-zI190RQ?e=sixyhr)
 
 # Repositorio con scripts
 
