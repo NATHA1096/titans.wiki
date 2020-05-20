@@ -98,9 +98,13 @@ Cantidad de mutantes generados:
 | NullValueIntentPutExtra | 7 |
 
 Enlaces para ver un ejemplo de mutante generado para cada operador:
+
 [DifferentActivityIntentDefinition]()
+
 [InvalidKeyIntentPutExtra]()
+
 [NullIntent]()
+
 [NullValueIntentPutExtra]()
 
 # Repositorio con scripts
