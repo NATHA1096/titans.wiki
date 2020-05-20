@@ -23,6 +23,7 @@ Las maquinas disponibles para las pruebas son:
 
 ## Objetivos del proceso de pruebas
 
+  * Crear worker para ejecutar los scripts de Calabash
   * Generar scripts para nuevas funcionalidades.
   * Detectar nuevos defectos de la aplicación a través de pruebas BDT.
   * Ejecutar pruebas utilizando una matriz de dispositivos.
@@ -64,28 +65,24 @@ Las maquinas disponibles para las pruebas son:
 
 ### MutAPK
 
-La implementación de las mutaciones con esta herramienta en teoría es mucho mas sencilla, pero lamentablemente tuvimos de principio problemas para ejecutarla ya que el `.jar version 1.0.0` tiene problemas, se logro ejecutar con el `.jar versión 0.0.1` en el cual logro levantar la herramienta correctamente, pero para habitica Móvil los mutantes no se crearon, los carpetas salieron vacías, finalmente se decidió llevar un ejercicio de mutación con la aplicación My expenses el cual relacionaremos a continuación, finalmente cabe acotar que no levantamos scripts de pruebas para my expenses ya que nuestro grupo ha trabajado con habitica Movil y web por ser solo de 3 integrantes y nos ha parecido mas eficaz invertir el tiempo en mejorar y hacer crecer lo que tenemos tanto en scripts como en desarrollo de la herramienta de pruebas.
+Teniendo en cuenta que el tutor realizó una modificación sobre la herramienta mutAPK, fué posible generar los mutantes para la aplicación móvil de habítica ya que en el pasado sprint no se había podido por errores que quedaron documentados en el siguiente [LINK-Sprint 4](https://github.com/NATHA1096/titans/wiki/Sprint-4-Estrategia-de-pruebas-habitica-movil).
 
-![png-mutapk](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/errorMutAPK.png)
+Para este caso se generaron 10 mutantes por medio de la siguiente instrucción:
+`java -jar .\target\MutAPK-0.0.1.jar .\com.habitrpg.android.habitica.apk com.habitrpg.android.habitica .\mutants\ .\extra\ .\ true 10`, en la siguiente imagen se aprecian los resultados:
 
-### Mutación con My expenses
- 
-Para el desarrollo del ejercicio se generaron 50 mutantes por medio de la siguiente instrucción:
-`java -jar .\target\MutAPK-0.0.1.jar .\my-expenses-3-0-3-1.apk org.totschnig.myexpenses .\mutants\ .\extra\ .\ true 50`, en la siguiente imagen se aprecian los resultados del ejercicio:
+![](https://github.com/NATHA1096/titans/blob/master/images/habitica%20Android%20imagenes/mutantesGenerados.JPG)
+![](https://github.com/NATHA1096/titans/blob/master/images/habitica%20Android%20imagenes/mutantes.JPG)
 
-![png-myexpenses](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/MyExpenses.jpeg)
-
-Utilizamos los siguientes 5 operadores de mutación:
+Para la configuración de los operadores de mutación escogimos 4 los cuales tenian que ser de tipo AST para que funcionaran con esta herramienta:
 
 | Operadores de mutación |
 |----|
-| 1	=	ActivityNotDefined |
 | 2	=	DifferentActivityIntentDefinition |
-| 3	=	InvalidActivityName |
 | 4	=	InvalidKeyIntentPutExtra |
-| 5	=	InvalidLabel |
+| 6	=	NullIntent |
+| 7	=	NullValueIntentPutExtra |
 
-Los 50 mutantes fueron generados correctamente y se compilaron bien debido ya que generó el apk firmado y sin firmar para cada mutante.
+Los 10 mutantes fueron generados correctamente y se compilaron bien debido a que generó el apk firmado y sin firmar para cada mutante.
 
 No logramos subir los mutantes al repositorio por el peso del material generado, sin embargo si en las entregas posteriores es requerida, podemos seleccionar la información mas indispensable para compartirla.
 
