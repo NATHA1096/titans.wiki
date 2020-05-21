@@ -59,15 +59,17 @@ Las maquinas disponibles para las pruebas son:
 
 ## Tipos y niveles de pruebas
 
-Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 25 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Para esta iteración hemos decidido implementar nuevas pruebas para intentar detectar mas defectos sobre la aplicación, adentrandonos en otras características. 
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 25 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Para esta iteración hemos decidido implementar nuevas pruebas para intentar detectar más defectos sobre la aplicación, adentrandonos en otras características. 
 
 ## Resultados
 
-Al correr un set de pruebas de las 15 funcionalidades, hemos encontrado 6 errores sobre la aplicación base, los cuales estan formalmente reportados en https://grupo5.backlog.com/ y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y levantar un script adecuado para nuestro siguiente sprint.
+Al correr un set de pruebas de las 25 funcionalidades, hemos encontrado 5 nuevos errores sobre la aplicación base, los cuales estan formalmente reportados en https://grupo5.backlog.com/ y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y el escenario para posiblemente poder reproducirlo ya que son errores no recurrentes. Cada reporte cuenta con su imagen adjunta que indica en que parte del proceso se puedo encontrar la inconsistencia.
 
 Por otra parte al ejecutar nuestros scripts en diferentes modelos tenemos las siguientes observaciones:
 
-En el samsung se corrió el mismo test de pruebas pero ocasionalmente por la distribución en pantalla los scripts fallaban, es probable que se incurra en flaky test si hacemos uso de retardos ya que era la forma que se encontraba para que el script corriera en ciertas pantallas, por otro lado el tema de la ubicación del click dio problemas por la distribución de pantallas en ciertas vistas. Por otra parte hemos trabajo con las 2 herramientas para crear las mutaciones de la aplicación, por un lado Mdroid y por el otro MutAPK, a continuación compartimos los resultados de las pruebas con ambas herramientas.
+En el samsung se corrió el mismo test de pruebas pero ocasionalmente por la distribución en pantalla los scripts nuevamente fallaban con la instrucción de dar click orientado a ciertas partes de la pantalla, es probable que se incurra en flaky test si hacemos uso de retardos ya que era la forma que se encontraba para que el script corriera en ciertas pantallas. Por otra parte hemos trabajado con nuestro worker para correr unos scripts basicos y las pruebas ha sido satisfactorias, aunque lo tenemos orientado a prueba por script, aun no se asocia un pull de scripts, finalmente tambien es necesario antes de ejecutar el worker validar que exista un emulador corriendo o que este conectado un dispositivo asociado al PC. Despues de realizar mas scripts quedamos con algunos interrogantes como, ¿Los strings de los .feature podrian ser variables?, ¿Existen mas alternativas a los click por zona o a ubicar el elemento por su nombre en el DOM?, ¿Que se debe hacer cuando en los scripts se piden llenar listas dinamicas y no logramos ubicar el elemento en el DOM como un textbox sencillo, habria que crear step definition para llenarlo?, ¿Como seria posible crear el step definition para consumir el API de mockaroo para recibir datos dinamicos?.
+
+
 
 ### MutAPK
 
