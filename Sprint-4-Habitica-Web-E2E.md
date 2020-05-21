@@ -7,6 +7,8 @@ Aca vamos a hacer nuevos scripts para las siguientes funcionalidades faltantes:
   * crear equipo
   * invitar amigos a un equipo
   * editar equipo
+  * Invitar a una misión
+  * Abandonar una misión
   * visualizar miembros del equipo
   * enviar mensajes a miembros del equipo
   * eliminar equipo
