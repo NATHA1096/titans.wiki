@@ -55,6 +55,7 @@ Las maquinas disponibles para las pruebas son:
   * Elegir un ganador para un desafío
   * Terminar un desafío
   * Abandonar misión
+  * Eliminar equipo
 
 ## Tipos y niveles de pruebas
 
