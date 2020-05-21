@@ -67,7 +67,7 @@ Base de Datos: Mongo DB
   * Terminar un desafío
 
 * ## Tipos y niveles de pruebas
-..... Se van a ejecutar nuevamente las pruebas E2E sobre las funcionalidades mencionadas anteriormente, también se va hacer uso de la herramienta VRT con el objetivo de detectar más defectos en la aplicación. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts
+Para este ultimo sprint vamos a incrementar la cantidad de scripts con el objetivo de dar un alcance mayor a las pruebas E2E sobre las funcionalidades mencionadas anteriormente, también se va hacer uso de la herramienta VRT con el objetivo de detectar más defectos en la aplicación. El repositorio con estas pruebas es el siguiente: https://github.com/NATHA1096/testing-scripts
 
 * ## Resultados
 Los scripts E2E-Cypress ejecutados  sobre la aplicación para detectar más defectos son los siguiente:
