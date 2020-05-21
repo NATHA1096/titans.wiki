@@ -71,7 +71,7 @@ En el samsung se corrió el mismo test de pruebas pero ocasionalmente por la dis
 
 [Click aqui para descargar directamente el video.](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/UltimoSprint.mp4)
 
-![gif-Login-habiticamovil](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/UltimoSprint.gif)
+![gif-Login-habiticamovil](https://github.com/NATHA1096/titans/blob/master/images/habiticaAndroid/ultimoSprint.gif)
 
 ### MutAPK
 
