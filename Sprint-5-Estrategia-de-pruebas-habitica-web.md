@@ -74,7 +74,9 @@ Los scripts E2E-Cypress ejecutados  sobre la aplicación para detectar más defe
 
 * [PRIMEROS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Habitica-Web-E2E)
 * [SEGUNDOS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Sprint-4-Habitica-Web-E2E)
+* [TERCEROS SCRIPTS](https://github.com/NATHA1096/titans/wiki/Sprint-5-Habitica-Web-E2E)
 
 A continuación se muestran los resultados obtenidos al ejecutar las distintas pruebas anteriormente mencionadas.
 
+* <a href="https://github.com/NATHA1096/titans/wiki/Sprint-5-Habitica-Web-E2E">E2E</a>
 * <a href="https://github.com/NATHA1096/titans/wiki/Sprint-5-Habitica-Web-VRT">VRT</a>
