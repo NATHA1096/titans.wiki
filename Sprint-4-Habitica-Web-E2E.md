@@ -18,7 +18,9 @@ A continuación se muestra el detalle de los escenarios positivos y negativos qu
 1. Crear equipo(Party).
 2. Editar equipo dejando el nombre vacio.
 3. Editar equipo satisfactoriamente.
-4. Eliminar equipo.
+4. Invitar a una misión.
+5. Abandonar una misión.
+6. Eliminar equipo.
 
 ![](https://j.gifs.com/Jy96nJ.gif)
 
