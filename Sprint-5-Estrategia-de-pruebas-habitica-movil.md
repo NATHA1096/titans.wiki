@@ -59,11 +59,15 @@ Las maquinas disponibles para las pruebas son:
 
 ## Tipos y niveles de pruebas
 
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 25 funcionalidades de la aplicación móvil utilizando la herramienta calabash. Para esta iteración hemos decidido implementar nuevas pruebas para intentar detectar mas defectos sobre la aplicación, adentrandonos en otras características. 
 
 ## Resultados
 
+Al correr un set de pruebas de las 15 funcionalidades, hemos encontrado 6 errores sobre la aplicación base, los cuales estan formalmente reportados en https://grupo5.backlog.com/ y se encontraron también como parte de pruebas manuales, en algunos casos cuentan con el script de pruebas adecuado, en otros casos por la complejidad del script, se ha optado por dejar el reporte y levantar un script adecuado para nuestro siguiente sprint.
 
+Por otra parte al ejecutar nuestros scripts en diferentes modelos tenemos las siguientes observaciones:
 
+En el samsung se corrió el mismo test de pruebas pero ocasionalmente por la distribución en pantalla los scripts fallaban, es probable que se incurra en flaky test si hacemos uso de retardos ya que era la forma que se encontraba para que el script corriera en ciertas pantallas, por otro lado el tema de la ubicación del click dio problemas por la distribución de pantallas en ciertas vistas. Por otra parte hemos trabajo con las 2 herramientas para crear las mutaciones de la aplicación, por un lado Mdroid y por el otro MutAPK, a continuación compartimos los resultados de las pruebas con ambas herramientas.
 
 ### MutAPK
 
