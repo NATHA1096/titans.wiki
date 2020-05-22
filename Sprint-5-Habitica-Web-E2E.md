@@ -38,4 +38,4 @@ A continuación se muestra el detalle de los escenarios positivos y negativos qu
 [Click aqui para ver directamente el video parte 3.](https://j.gifs.com/BNGRYY.gif)
 
 
-[Click aqui para ver los screenshots de Chrome]()
+[Click aqui para ver los screenshots de Chrome](https://github.com/NATHA1096/titans/tree/master/images/habitica/E2E%20Screenshots/crear_unirse_editar_ganar_terminar_desafio)
