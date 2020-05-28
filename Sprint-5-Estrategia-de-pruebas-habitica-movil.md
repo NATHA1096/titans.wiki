@@ -69,7 +69,7 @@ Por otra parte al ejecutar nuestros scripts en diferentes modelos tenemos las si
 
 En el samsung se corrió el mismo test de pruebas pero ocasionalmente por la distribución en pantalla los scripts nuevamente fallaban con la instrucción de dar click orientado a ciertas partes de la pantalla, es probable que se incurra en flaky test si hacemos uso de retardos ya que era la forma que se encontraba para que el script corriera en ciertas pantallas. Por otra parte hemos trabajado con nuestro worker para correr unos scripts basicos y las pruebas ha sido satisfactorias, aunque lo tenemos orientado a prueba por script, aun no se asocia un pull de scripts, finalmente tambien es necesario antes de ejecutar el worker validar que exista un emulador corriendo o que este conectado un dispositivo asociado al PC. Despues de realizar mas scripts quedamos con algunos interrogantes como, ¿Existen mas alternativas a los click por zona o a ubicar el elemento por su nombre en el DOM?, ¿Que se debe hacer cuando en los scripts se piden llenar listas dinamicas y no logramos ubicar el elemento en el DOM como un textbox sencillo, habria que crear step definition para llenarlo?.
 
-Se realizaron pruebas de de la aplicación con conexión a red de manera itermitente, lo cual fue el detonante para encontrar mas del 80% de los errores que se documentaron.
+Se realizaron pruebas de la aplicación con conexión a red de manera itermitente, lo cual fue el detonante para encontrar mas del 80% de los errores que se documentaron.
 
 Por ultimo queremos hacer mención a la implementación de generación de datos por medio ruby para el script de creación de usuario el cual ha sido satisfactorio ya que el script quedo 100% reutilizable.
 
@@ -121,7 +121,7 @@ Enlaces para ver un ejemplo de mutante generado para cada operador:
 
 [NullValueIntentPutExtra](https://uniandes-my.sharepoint.com/:u:/g/personal/na_alvarezc_uniandes_edu_co/EcBwaHAFBY9OrgDFyt0jYvQBw41h5F_JsUO7DI-zI190RQ?e=sixyhr)
 
-Finalmente de los mutantes, lo de tipo NullValueIntentPutExtra no generaron un APK y de los 3 restantes, hubo uno que se considero como no nacido, ya que al intentar ejecutar el app la aplicación se reinicia y los 2 restantes mantienen vivos sus defectos, ya que no fueron detectados.
+Finalmente de los mutantes, lo de tipo NullValueIntentPutExtra no generaron un APK y de los 3 restantes, hubo uno que se considero como no nacido, ya que al intentar ejecutar el app, la aplicación se reinicia y los 2 restantes mantienen vivos sus defectos, ya que no fueron detectados.
 
 # Repositorio con scripts
 
