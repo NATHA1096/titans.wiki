@@ -37,6 +37,9 @@ Base de Datos: Mongo DB
   * Generar scripts para nuevas funcionalidades.
   * Ejecución de pruebas de sobre la aplicación web.
   * Generación de reportes sobre las pruebas realizadas.
+  * **Realizar pruebas de conexión para identificar el comportamiento de la aplicación.**
+  * **Probar la aplicación con diferentes resoluciones para ver si es responsive.**
+  * ** Realizar mayor cantidad de pruebas sobre Firefox para identificar si existen diferencias con Chrome. **
   * Detectar más defectos de la aplicación a través de las pruebas realizadas.
 
 * ## Funcionalidades a probar
@@ -80,3 +83,9 @@ A continuación se muestran los resultados obtenidos al ejecutar las distintas p
 
 * <a href="https://github.com/NATHA1096/titans/wiki/Sprint-5-Habitica-Web-E2E">E2E</a>
 * <a href="https://github.com/NATHA1096/titans/wiki/Sprint-5-Habitica-Web-VRT">VRT</a>
+
+Pruebas con Firefox: Al correr todos los scripts generados con Firefox se detecta un error por parte de Cypress que no tiene compatibilidad con ciertos elementos y por eso no se obtiene resultados claros sobre su ejecución.
+
+Pruebas de conexión: Se detecta que al no tener conexión la aplicación intenta cumplir con las diferentes funcionalidades como ver hábitos o información que se guarda en cache, sin embargo si no la encuentra simula que esta cargando pero no da ningún feedback a los usuarios y pareciera que no funciona. Además un error grande que se encontró es que al agregar un habito deja crearlo y se muestra en el dashboard, sin embargo al volver a tener conexión desaparece.
+
+Pruebas con diferentes resoluciones: Se detecto que a primera vista la aplicación web se ajusta correctamente al tamaño de dispositivos pequeños, sin embargo al realizar pruebas con mayor detalle se nota que algunas notificaciones se muestras desproporcionadas y algunos paneles de navegación son diferentes. También en cuanto a la usabilidad en el menú de navegación se nota que solo deja desplegar las opciones con la flecha y si el dispositivo es muy pequeño es bastante difícil para los usuarios realizar este tipo de acciones.
