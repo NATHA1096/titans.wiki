@@ -27,8 +27,9 @@ Las maquinas disponibles para las pruebas son:
   * Generar scripts para nuevas funcionalidades.
   * Detectar nuevos defectos de la aplicación a través de pruebas BDT.
   * **Ejecutar pruebas utilizando una matriz de dispositivos**.
-  * Insertar mutantes utilizando la herramienta mutAPK.
+  * **Insertar mutantes utilizando la herramienta mutAPK**.
   * Generación de reportes sobre las pruebas realizadas.
+  * **Pruebas del app sin conexión**.
 
 ## Funcionalidades a probar
   * Login
