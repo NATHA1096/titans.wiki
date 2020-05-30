@@ -26,7 +26,7 @@ Las maquinas disponibles para las pruebas son:
   * Crear worker para ejecutar los scripts de Calabash
   * Generar scripts para nuevas funcionalidades.
   * Detectar nuevos defectos de la aplicación a través de pruebas BDT.
-  * Ejecutar pruebas utilizando una matriz de dispositivos.
+  * **Ejecutar pruebas utilizando una matriz de dispositivos**.
   * Insertar mutantes utilizando la herramienta mutAPK.
   * Generación de reportes sobre las pruebas realizadas.
 
