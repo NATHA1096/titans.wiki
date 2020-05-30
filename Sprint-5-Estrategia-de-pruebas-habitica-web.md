@@ -39,7 +39,7 @@ Base de Datos: Mongo DB
   * Generación de reportes sobre las pruebas realizadas.
   * **Realizar pruebas de conexión para identificar el comportamiento de la aplicación.**
   * **Probar la aplicación con diferentes resoluciones para ver si es responsive.**
-  * ** Realizar mayor cantidad de pruebas sobre Firefox para identificar si existen diferencias con Chrome. **
+  * **Realizar mayor cantidad de pruebas sobre Firefox para identificar si existen diferencias con Chrome.**
   * Detectar más defectos de la aplicación a través de las pruebas realizadas.
 
 * ## Funcionalidades a probar
